@@ -84,7 +84,7 @@
       <div class="section-head">
         <span class="index">01</span>
         <h2>Selected work</h2>
-        <span class="count">5 case studies + 3 quick hits · visuals recreated with example data</span>
+        <span class="count">5 case studies + 4 quick hits · visuals recreated with example data</span>
       </div>
 
       <!-- ========== CASE 1 · BIGOPS ========== -->
@@ -419,65 +419,65 @@
           <div class="case-kicker">
             <span class="case-no">CS/05</span>
             <div class="case-tags">
-              <span class="tag">AI tools</span><span class="tag">Instant notifications</span><span class="tag">Hands-free workflows</span>
+              <span class="tag">AI agents</span><span class="tag">Run on schedules</span><span class="tag">Act unattended</span>
             </div>
           </div>
-          <h3>The automation toolkit: small tools, permanent wins</h3>
+          <h3>The agent fleet: chores that run themselves on a schedule</h3>
           <div class="case-block">
             <h4>Problem</h4>
-            <p>Dozens of small recurring chores: chasing approvals, writing up meeting actions, bulk-editing orders. Individually minor. Together, a full-time job.</p>
+            <p>Beneath the big systems sits a layer of pure chasing: approving routine purchase orders, collecting action items, watching carrier claim deadlines, reminding branch leads to count stock. None of it is hard. All of it needs a human to remember, several times a day.</p>
           </div>
           <div class="case-block">
             <h4>What I built</h4>
-            <p>Small tools that each remove one chore for good. Approvals land in Slack <strong>the second they are requested</strong>. <strong>AI reads every meeting transcript</strong> and posts the action items to the team. Another tool updates hundreds of orders on its own, in minutes instead of days.</p>
+            <p>It started as one-shot tools, like AI-written meeting actions posted to Slack. Now it is a fleet of <strong>AI agents that run on schedules and act on their own</strong>. One reviews and approves routine purchase orders three times a day across all three branches, flagging anything unusual. Another sweeps Slack for action items, then <strong>checks the live systems to verify what is actually done</strong>. Others watch carrier claim deadlines daily and chase weekly stock counts. Only the exceptions reach a human.</p>
           </div>
           <div class="case-block">
             <h4 class="impact-h">Impact</h4>
-            <p>Core contributors to the 80+ hours of manual work eliminated every week.</p>
+            <p>The chasing layer runs without me. Approvals clear in hours instead of days, claim deadlines stopped slipping, and the to-do list writes and audits itself.</p>
           </div>
           <div class="case-metrics">
-            <span class="metric-chip"><b>4</b> standing automations</span>
-            <span class="metric-chip"><b>Approvals</b> in seconds</span>
+            <span class="metric-chip"><b>4</b> agents on schedules</span>
+            <span class="metric-chip"><b>~7</b> runs per day</span>
+            <span class="metric-chip"><b>Exceptions</b> only, to a human</span>
           </div>
         </div>
         <div class="case-visual">
           <div class="mock">
             <div class="mock-bar">
               <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="mock-title">meeting-todos / pipeline</span>
+              <span class="mock-title">agent-fleet / schedules / today</span>
             </div>
             <div class="mock-body">
-              <div class="pipeline">
-                <div class="pipe-row">
-                  <div class="pipe-node">
-                    <div class="p-name">Fireflies</div>
-                    <div class="p-sub">meeting transcript</div>
-                  </div>
-                  <div class="pipe-arrow">→</div>
-                  <div class="pipe-node" style="border-color:rgba(245,166,35,0.4)">
-                    <div class="p-name" style="color:var(--amber)">Claude</div>
-                    <div class="p-sub">extract actions</div>
-                  </div>
-                  <div class="pipe-arrow">→</div>
-                  <div class="pipe-node">
-                    <div class="p-name">Slack</div>
-                    <div class="p-sub">team channel</div>
-                  </div>
-                </div>
+              <table class="mock-table" style="margin-bottom:12px;">
+                <thead>
+                  <tr><th>Agent</th><th>Schedule</th><th>Last run</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>po-approver</td><td>3x daily</td><td>14 approved, 1 flagged</td>
+                    <td><span class="pill amber">1 flag</span></td>
+                  </tr>
+                  <tr>
+                    <td>action-sweep</td><td>3x weekdays</td><td>6 found, 4 verified done</td>
+                    <td><span class="pill green">Clear</span></td>
+                  </tr>
+                  <tr>
+                    <td>claims-watch</td><td>daily</td><td>2 claims nearing deadline</td>
+                    <td><span class="pill red">Action</span></td>
+                  </tr>
+                  <tr>
+                    <td>stock-nudge</td><td>weekly</td><td>5 branch leads chased</td>
+                    <td><span class="pill green">Sent</span></td>
+                  </tr>
+                </tbody>
+              </table>
+              <div class="slack-msg" style="border-left-color:var(--amber);">
+                <div class="s-head">#ops-alerts · today 09:04</div>
+                <div class="s-body">⚠ PO held for review: frame mouldings at 3x the usual quantity for this branch → left for a human. The other 14 were approved.</div>
               </div>
-              <div class="slack-msg">
-                <div class="s-head">#ops-team · today 09:32</div>
-                <div class="s-body">
-                  ✅ 4 actions from Production Sync:<br>
-                  · Confirm courier cutoff for DE exports (Ops)<br>
-                  · Rebook Thursday framing shift (Roster)<br>
-                  · Chase moulding PO #4471 (Purchasing)<br>
-                  · QC spot-check on acrylic batch 12 (QC)
-                </div>
-              </div>
-              <div class="slack-msg" style="border-left-color:var(--amber); margin-top:8px;">
-                <div class="s-head">#approvals · today 11:04</div>
-                <div class="s-body">🔔 PO awaiting approval · Frame mouldings · £1,860 · submitted by Ops → <span style="color:var(--blue)">Review in ApprovalMax</span></div>
+              <div class="slack-msg" style="margin-top:8px;">
+                <div class="s-head">#ops-team · today 09:31</div>
+                <div class="s-body">✅ Action sweep: 4 of 6 open items verified complete against live systems. 2 still open: courier cutoff confirmation (Ops), moulding PO chase (Purchasing).</div>
               </div>
             </div>
           </div>
@@ -498,6 +498,11 @@
             <h4>EU Customs Reform briefing</h4>
             <p>Mapped the 2026 EU customs changes against every order flow; leadership got a two-page action plan, not a consultancy engagement.</p>
             <span class="metric-chip"><b>2 pages</b>, from source material</span>
+          </div>
+          <div class="also-card">
+            <h4>US customs paperwork app</h4>
+            <p>One form in, a complete US import pack out: Lacey Act declaration, commercial invoice and courier paperwork for framed-print shipments.</p>
+            <span class="metric-chip"><b>3</b> documents from one form</span>
           </div>
           <div class="also-card">
             <h4>Brooklyn hiring playbook</h4>

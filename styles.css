@@ -619,7 +619,7 @@ svg text { font-family: var(--mono); }
 .also-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .also-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 .also-card {
