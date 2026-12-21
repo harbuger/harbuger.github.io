@@ -1,545 +1,466 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Taha Shaikh · Operations x Automation</title>
-<meta name="description" content="Head of Operations who builds the AI automations, dashboards and forecasting systems his teams run on. Portfolio of operations tooling built at a global fine-art printing company.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taha Shaikh, Head of Operations</title>
+<meta name="description" content="Taha Shaikh runs global operations across four sites and builds the AI that keeps them lean. See the AI agents, auction process, supply chain and Magnum Photos sale behind the results.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://harbuger.github.io/">
+<meta property="og:title" content="Taha Shaikh, Head of Operations"><meta property="og:description" content="I run global operations, and build the AI that keeps them lean.">
+<meta property="og:image" content="https://harbuger.github.io/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23102944'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='700' fill='%23fff' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<meta name="claude:search" content="A one-page professional portfolio for an operations leader, in white and navy. A portrait sits beside the headline and live local times at four sites. Below are animated stories of AI agents, an art auction process and a supply chain, a sale tracker you can drag through day by day, recreated product screens, a career history and contact details. Also called a personal site or online resume.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230b0c0f'/><text y='72' x='50' text-anchor='middle' font-size='62' fill='%23f5a623' font-family='Georgia'>T</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&family=Schibsted+Grotesk:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#15202e;--soft:#4d5b6c;--navy:#14304f;--mid:#5d7fa6;--pale:#dbe4ee;--line:#cfd7e0;--oak:#b67d32}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 "Source Sans 3","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1,h2,h3,.n{font-family:"Source Serif 4",Georgia,serif;letter-spacing:-.015em}
+h1{font-size:clamp(36px,4.5vw,60px);line-height:1.08;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(28px,3vw,38px);line-height:1.15;font-weight:600;text-wrap:balance}
+h3{font-size:clamp(23px,2.2vw,29px);line-height:1.2;font-weight:600;text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--oak);outline-offset:3px}
+.in{max-width:1200px;margin-inline:auto;padding-inline:max(4vw,20px)}
+.pad{padding-block:clamp(56px,7vw,104px)}
+
+/* header: the photo's own background fades into the navy */
+.top{background:#102944;color:#fff;position:relative;overflow:hidden;display:grid;grid-template-rows:auto 1fr;min-height:clamp(600px,49vw,900px)}
+.top>*{position:relative}
+.top .shot{position:absolute;right:0;top:0;height:100%;width:auto;max-width:none}
+.top .in{width:100%}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px 30px;padding-block:20px}
+nav b{margin-right:auto;font:600 21px "Source Serif 4",Georgia,serif}
+nav a{text-decoration:none;padding-block:10px;font-weight:600;font-size:17px;text-shadow:0 1px 8px #0a1c30}nav a:hover{text-decoration:underline}
+.hero{align-self:center;padding-block:clamp(20px,3vw,44px) clamp(36px,4.5vw,68px)}
+.hero>*{max-width:min(33rem,40vw)}
+.hero p{font-size:20px;line-height:1.55;color:#d3dfec;margin:22px 0 30px}.hero p strong{color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:600 17px/1.2 "Source Sans 3","Segoe UI",sans-serif;min-height:50px;padding:14px 22px;border:1.5px solid var(--navy);background:none;color:var(--navy);border-radius:3px;text-decoration:none;cursor:pointer;overflow-wrap:anywhere}
+.btn.main{background:var(--navy);color:#fff}.btn:hover{background:var(--mid);border-color:var(--mid);color:#fff}
+.top .btn{border-color:#ffffffa6;color:#fff}.top .btn.main{background:#fff;border-color:#fff;color:var(--navy)}.top .btn:hover{background:#dbe4ee;border-color:#dbe4ee;color:var(--navy)}
+.sites{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:12px 20px;margin-top:40px;padding-top:16px;border-top:1px solid #ffffff4d;line-height:1.3;font-size:16px}
+.sites b{display:block}.sites span{font-variant-numeric:tabular-nums;color:#c4d3e3}
+
+.res{border-block:1px solid var(--line)}
+.res dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.res div div{padding:30px 26px 30px 0}.res dl>div+div{border-left:1px solid var(--line);padding-left:26px}
+.res dt{font:600 clamp(32px,3.5vw,46px)/1 "Source Serif 4",Georgia,serif;color:var(--navy);letter-spacing:-.02em;margin-bottom:9px}
+.res dd{color:var(--soft);line-height:1.4;font-size:17px}
+
+/* selected work: recreated product screens */
+.piece{border-top:1px solid var(--line);padding-block:clamp(40px,5vw,72px)}
+.ph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:16px clamp(32px,5vw,80px);margin-bottom:30px}
+.ph p{color:var(--soft);max-width:40em}.ph p+p{margin-top:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{font:600 16px/1.2 "Source Sans 3","Segoe UI",sans-serif;min-height:44px;padding:10px 16px;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:3px;cursor:pointer}
+.tabs button:hover{border-color:var(--navy)}.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.say{color:var(--soft);margin-bottom:14px}[hidden]{display:none!important}
+.res2{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px 40px}.piece>.cap{margin-top:14px}
+.shell{container-type:inline-size}
+.win{display:grid;grid-template-columns:auto minmax(0,1fr);border:1px solid #cbd4de;border-radius:10px;overflow:hidden;box-shadow:0 18px 44px -18px #14304f59;font:14px/1.45 ui-sans-serif,system-ui,"Segoe UI",sans-serif;color:#1b2430;background:#fff}
+.win p,.win h4,.win h5,.win h6,.win ul,.win ol{margin:0}.win h4{font-size:21px;line-height:1.2;font-weight:700}.win h5{font-size:15px;font-weight:650}.win h6{font-size:13px;font-weight:700;opacity:.8}
+.win i,.win u,.win em{font-style:normal;text-decoration:none}.win small{font-size:13px}.win .main{padding:18px 20px 22px}
+.win aside{width:206px;padding:14px 10px;border-right:1px solid #e5e7eb;background:#fafafa;display:flex;flex-direction:column;gap:2px}
+.win aside i{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;border-radius:7px}.win aside i.sub{padding-left:24px}.win aside small{padding:12px 10px 4px;font-size:12px;font-weight:600;color:#66717d}
+.win aside .logo{padding:4px 10px 14px;font-size:16px;display:flex;align-items:center;gap:9px}
+.win aside em{background:#d23c41;color:#fff;border-radius:99px;font-size:12px;padding:0 7px;font-weight:700}
+.bar{display:flex;align-items:center;gap:12px;margin-bottom:14px}.bar b{font-size:20px}.ln{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:14px}.ln.end{justify-content:flex-end}.sx{overflow-x:auto}
+.box{border:1px solid #e5e7eb;border-radius:10px;padding:15px 17px;background:#fff}.bt{border:1px solid #d6dbe2;border-radius:7px;padding:7px 13px;font-weight:600;font-size:13.5px;background:#fff;white-space:nowrap}.win .mut{color:#5f6875}
+/* ticket desk */
+.desk{display:block;background:#EEF0EC;color:#15181D;font-family:"Schibsted Grotesk",system-ui,sans-serif}.dtop{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;padding:13px 18px;border-bottom:1.5px solid #15181D;color:#5B636C}.dtop .dl{font-size:20px;color:#15181D;letter-spacing:-.015em}.dtop .u b{color:#B42318}.dtop .c b{color:#1E4FB4}.dtop .f b{color:#7a4f00}.dtop .sw{margin-left:auto}
+.dgrid{display:grid;grid-template-columns:140px minmax(0,1fr) minmax(0,1.25fr);gap:16px;padding:16px 18px 20px}.rail{display:grid;align-content:start;gap:2px}.win .rail small{font-size:12px;font-weight:600;color:#5f6770;padding:8px 8px 4px}.rail i{display:flex;justify-content:space-between;padding:6px 9px;border-radius:7px;color:#4f5760;font-weight:500}.rail i.on{background:#15181D;color:#fff}
+.queue{display:grid;gap:7px;align-content:start}.desk .row{background:#fff;border:1px solid #DADDD6;border-left:4px solid #C3C8C0;border-radius:8px;padding:10px 12px;font-size:14px}.desk .urgent{border-left-color:#B42318}.desk .soon{border-left-color:#8A5A00}.desk .cur{background:#E6ECF7;border-color:#1E4FB4;border-left-color:#B42318}
+.r1{display:flex;gap:7px;align-items:center;font-size:13px}.r1 .ag{margin-left:auto;color:#5B636C}.win .r2{font-weight:600;line-height:1.3;margin-top:4px}.win .r3{color:#5B636C;font-size:13px;margin-top:3px}
+.tg{font-size:12px;font-weight:600;border-radius:4px;padding:1px 7px}.tg.sl{background:#EFE8F7;color:#6B3FA0}.tg.fr{background:#FBF0D9;color:#7a4f00}.tg.su{background:#DFF1EE;color:#0B665d}.tg.ur{background:#FBE9E7;color:#B42318}.tg.op{background:#E1F0F5;color:#08657f}
+.tick{background:#fff;border:1px solid #DADDD6;border-radius:12px;padding:17px 19px}.win .tick h5{font-size:18px;line-height:1.25;margin:8px 0 14px}.plan{background:#E4ECFA;border-radius:9px;padding:13px 15px}.win .plan small,.win .reply small{font-weight:700;font-size:12px;color:#1E4FB4}.win .plan ol{padding-left:20px;margin:7px 0 13px;display:grid;gap:4px}.stb{display:inline-block;background:#1E4FB4;color:#fff;font-weight:600;border-radius:7px;padding:8px 15px}.reply{border:1px solid #DADDD6;border-radius:9px;padding:12px 15px;margin-top:11px}.win .reply p{margin:6px 0 11px}.reply span{border:1px solid #C3C8C0;border-radius:7px;padding:4px 12px;font-weight:600;font-size:13px;margin-right:7px;display:inline-block}
+.slack{border:1px solid #cbd4de;border-left:4px solid #c93237;border-radius:6px;padding:16px 20px;margin-top:18px;font-size:16px;line-height:1.45;display:grid;gap:7px;background:#fff}.sh{display:flex;gap:10px;align-items:center}.sh small{color:var(--soft);font-size:14px}.sh .av{background:var(--navy);color:#fff;border-radius:6px;width:32px;height:32px;display:grid;place-items:center;font-size:13px;font-weight:700}
+.rg{font-size:12px;font-weight:700;border-radius:4px;padding:1px 5px}
+/* bigops, live look */
+.cap{font-size:15px;color:var(--soft)}.win .ln.end{background:none}
+.bo{background:#fcfcfd;color:#171d26}.bo aside{background:#f9fafb}.bo aside i{color:#4d5a69}.bo aside .logo{gap:0;color:#1A2818}.bo .logo u{width:20px;height:20px;border-radius:5px;background:linear-gradient(90deg,#0000 30%,#fff 30% 42%,#0000 42% 58%,#fff 58% 70%,#0000 70%) center/100% 45% no-repeat #4A6838;margin-right:9px}.bo .logo span{color:#4A6838}.bo aside i.on{background:#e6f1f5;color:#23708c;font-weight:600}.bo aside em.bl{background:#6cb6d0;color:#0d2b36}
+.gr{background:#F6F8F2}.gr aside{background:#F4F6F0}.gr aside i.on{background:#e6e9e0;color:#2A4818;box-shadow:inset 3px 0 #4A6838}.bo .box{border-color:#e3e7ed}.gr .box{border-color:#D8E0D0;margin-top:14px}
+.hr{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.hr>:first-child{margin-right:auto}.hr.end2{margin-top:14px;justify-content:flex-end}.hr.end2>:first-child{margin-left:auto;margin-right:0}
+.seg{display:inline-flex;border:1px solid #e3e7ed;border-radius:7px;overflow:hidden;font-size:13px;font-weight:600}.seg u{padding:4px 10px}.seg u.on{background:#2A4818;color:#fff}.seg.g{border-color:#D8E0D0}.seg.g u.on{background:#4A6838}.bt.gs{background:#4A6838;border-color:#4A6838;color:#fff}.bt.gl{border-color:#4A6838;color:#2A4818}
+.k3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 12px}.k3 div{border:1px solid #e3e7ed;border-radius:9px;background:#fff;padding:13px 16px}.k3 b{display:block;font-size:28px;line-height:1.3;color:#1A2818}.k3 small{color:#5b6875}.k3 small:first-child{font-weight:600;color:#3a4654}.k3 small:first-child::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:7px}
+.tl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;border:1px solid #e3e7ed;border-radius:9px;background:#fff;padding:9px 14px;margin-bottom:12px;color:#4d5a69}.tl b{color:#1A2818}.gb{background:#EDF7EF;color:#256b2a;border:1px solid #BBD9BF;border-radius:6px;padding:3px 10px;font-size:13px;font-weight:600}
+.ci{display:grid;grid-template-columns:minmax(0,1fr) 132px;border:1px solid #e3e7ed;border-radius:9px;background:#fff;margin-top:8px}.ci.op{background:#FAFDF5;border-color:#c9d4bd}.ci>div{padding:13px 16px}.ci>div+div{border-left:1px solid #e3e7ed}.ci p{display:flex;gap:9px;align-items:center;margin-bottom:3px}.ci p b{font-size:16px;color:#1A2818;margin-right:auto}.ci .av{width:28px;height:28px;border-radius:50%;background:#D8E3CC;color:#2A4818;font-size:12px;font-weight:700;display:grid;place-items:center}.ci .bt{padding:4px 10px;font-size:13px}.ci small{color:#566052}.ci .rg{margin-right:6px;padding:2px 7px}.ci>div>.rg:first-of-type{margin-top:7px;display:inline-block}
+.ci>div+div>b{display:block;font-size:21px;line-height:1.1}.sb{display:block;height:4px;border-radius:2px;background:#D4A020;margin:7px 0;overflow:hidden}.sb u{display:block;height:100%;background:#C63030}.po,.pc2{display:inline-block;border-radius:5px;padding:2px 8px;font-size:12.5px;font-weight:600;margin:0 4px 4px 0}.po{background:#FCE8E8;color:#a82424}.pc2{background:#FEF3D0;color:#7a4408}
+.rs{display:flex;flex-wrap:wrap;gap:2px 6px;align-items:center;margin-left:18px;padding:8px 14px;background:#FAFDF5;border-bottom:1px solid #edf1e6}.rs b{margin-right:auto;font-weight:600}.rs .po,.rs .pc2{margin:0}.rs small{width:5em;text-align:right;color:#566052}
+.kp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:16px 0}.kp div{border:1px solid #e3e7ed;border-radius:9px;background:#fff;padding:13px;display:flex;gap:11px;align-items:center}.kp u{width:32px;height:32px;border-radius:7px;background:radial-gradient(circle,#0000 5px,var(--c) 5.5px 7px,#0000 7.5px) #f3f5f7;flex:none}.kp b{display:block;font-size:22px;line-height:1.15}.win .kp small{font-size:12px;font-weight:600;color:#55616f}
+.win table{width:100%;border-collapse:collapse;margin-top:9px;font-size:14px}.win th{text-align:left;font-size:13px;line-height:1.25;font-weight:600;color:#55616f;padding:8px 9px;border-bottom:1px solid #e3e7ed;white-space:nowrap}.win td{padding:10px 9px;border-bottom:1px solid #eef1f4;white-space:nowrap}.win .ce td,.win .ce th{text-align:center}
+.sp{font-size:12px;font-weight:700;border-radius:99px;padding:3px 10px;white-space:nowrap}.rp{background:#e6f1f5;color:#23708c;border-radius:99px;padding:2px 10px;font-weight:600;font-size:13px}.mq{border:1px solid #e3e7ed;border-radius:6px;padding:3px 13px}
+.win .sec{font-size:13px;font-weight:600;color:#5b6875;margin-top:16px}.sec em{border:1px solid #e3e7ed;border-radius:99px;padding:1px 9px;margin-left:8px}
+.hc{border:1px solid #e3e7ed;border-radius:12px;background:#fff;display:grid;grid-template-columns:230px minmax(0,1fr) 180px;gap:22px;padding:17px;margin-top:11px}.hc h5{font-size:17px!important}.hc h5 em{background:#f3f5f7;border:1px solid #e3e7ed;color:#4d5a69;border-radius:4px;font-size:12px;padding:1px 6px;margin-left:8px;font-weight:600}.hc small{color:#5b6875}.hc>div:first-child small{display:block}.mono2{font-family:"IBM Plex Mono",Consolas,monospace}.hc dl{display:grid;grid-template-columns:1fr auto;gap:6px 10px;margin:11px 0 0;padding-top:11px;border-top:1px solid #edf0f3}.hc dt{color:#5b6875}.hc dd{margin:0;font-weight:600}.gn{color:#3f5f2c}
+.rl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:12px 0 0;text-align:center;font-size:12px;color:#5b6875}.rl span{position:relative;padding-top:22px}.rl span::before{content:"";position:absolute;top:1px;left:calc(50% - 7px);width:14px;height:14px;border-radius:50%;background:#eef1f4;border:1px solid #d5dbe2;z-index:1}.rl span+span::after{content:"";position:absolute;top:8px;right:50%;width:100%;height:2px;background:#e3e7ed}.rl .d::before{background:#4A6838;border-color:#4A6838}.rl .d+.d::after,.rl .d+.n::after{background:#4A6838}.rl .n::before{background:#fff;border:3px solid #4A6838}.rl .n{color:#2A4818;font-weight:700}
+.win .stg{display:flex;gap:10px;align-items:center;margin-top:26px}.stg>span{flex:1;height:6px;border-radius:3px;background:#edf0f3;overflow:hidden}.stg u{display:block;height:100%;background:#4A6838}
+.nums{background:#fafbfc;border:1px solid #edf0f3;border-radius:9px;padding:4px 13px}.nums p{display:flex;justify-content:space-between;align-items:center;padding:9px 0}.nums p+p{border-top:1px solid #edf0f3}.nums b{font-size:17px}.win .nums small{font-size:12px;font-weight:600}
+#cap{width:100%;height:auto;display:block;margin-top:10px}.win .lg{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;font-size:13px;color:#4c5e43;margin-top:11px}.lg span::before{content:"";display:inline-block;width:12px;height:9px;border-radius:3px;background:var(--c);margin-right:6px}
+.days{display:grid;grid-template-columns:repeat(8,minmax(74px,1fr));gap:9px;margin-top:13px}.days div{text-align:center;padding:7px 3px;border:1px solid #0000;border-radius:8px}.days .td{background:#EFF3E9;border-color:#D8E0D0}.days small{display:block;color:#5A6E50;font-weight:600}.days b{font-size:18px}.days span{display:block;border-radius:8px;overflow:hidden;margin-top:7px}.days i{color:#fff;height:27px;display:grid;place-items:center;font-weight:600}
+.rl .n{font-family:inherit;letter-spacing:0}.po,.pc2,.k3 small{white-space:nowrap}#cap{min-width:560px}.form .top{flex-direction:row}
+@container(max-width:620px){.ci p .bt{display:none}.win .k3 small:first-child{font-size:12px}}
+/* print sale tracker */
+.mg{display:block;background:#E8E9ED;font-family:Archivo,"Segoe UI",sans-serif;color:#14151A;padding:clamp(16px,2.2vw,30px) clamp(14px,2.2vw,30px) 26px}.mh{display:flex;justify-content:space-between;align-items:end;gap:12px;border-bottom:2px solid #14151A;padding-bottom:12px}.mh b{font-size:28px;letter-spacing:-.02em;line-height:1.1;font-weight:800}.mh b span{color:#C0392B}.mh small{display:block;color:#565b66}.mono,.mg td+td{font-family:"IBM Plex Mono",Consolas,monospace}
+.win.mg>h5{font-size:18px;margin:24px 0 10px}.mc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid #c9ccd4;background:#F5F6F8}.mc>div{padding:16px 17px}.mc:not(.gap)>div+div{border-left:1px solid #c9ccd4}.mc.gap{gap:14px;border:0;background:none}.mc.gap>div{border:1px solid #c9ccd4;background:#F5F6F8}
+.mt1{display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:600}.pc{border:1px solid;border-radius:2px;font:600 12px/1.3 "IBM Plex Mono",monospace;padding:3px 7px;white-space:nowrap}.pc.ok1{color:#0c7a2b}.pc.no{color:#b52a1c}.mc strong{font-size:38px;line-height:1.15;letter-spacing:-.02em;margin-right:8px}.mc small{color:#565b66}.mc dl{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:9px 0 0}.mc dt{font:600 14px "IBM Plex Mono",monospace}.mc dd{margin:0;font-size:13px;color:#565b66}
+.mc svg{width:100%;height:auto;display:block;margin-top:8px}.mg table{background:#F5F6F8;border:1px solid #c9ccd4;margin:0}.mg td,.mg th{border-color:#d5d8de}.mg td:nth-child(n+3),.mg th:nth-child(n+3){text-align:right}
+@container(max-width:760px){.win aside,.rail{display:none}.win{grid-template-columns:minmax(0,1fr)}.dgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.hc{grid-template-columns:minmax(0,1fr)}}
+@container(max-width:620px){.opts,.split,.split.wide,.three,.mc,.dgrid{grid-template-columns:minmax(0,1fr)}.mc:not(.gap)>div+div{border-left:0;border-top:1px solid #c9ccd4}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.q{grid-template-columns:2.4em repeat(3,minmax(0,1fr))}.cb{padding:7px 8px;font-size:13px}.k3{gap:7px}.k3 div{padding:10px}.k3 small:last-child{display:none}.ci{grid-template-columns:minmax(0,1fr) 104px}.ci>div{padding:11px}.rs{margin-left:0}.sell .card .ln h6{width:100%}.win .main{padding:15px 14px 18px}.form .top{margin:-15px -14px 14px;padding:9px 14px}.dtop .sw{margin:0}.rl{font-size:0}.rl .n{font-size:12px;white-space:nowrap}}
+@media(max-width:860px){.ph{grid-template-columns:minmax(0,1fr)}.lanes{grid-template-columns:minmax(0,1fr)}.lane{grid-template-columns:minmax(0,1fr);gap:8px}.lane span+span::before,.meet span+span::before,.meet::before,.meet::after{display:none}.meet{grid-column:1;grid-row:auto;padding:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}.lane.s{margin-top:6px}}
+/* animated stories: shared player */
+.film{background:#102944;color:#fff;border-radius:10px;padding:clamp(16px,2.4vw,32px);box-shadow:0 18px 44px -18px #14304f8c}
+.fgrid{display:grid;grid-template-columns:minmax(0,31fr) minmax(0,69fr);gap:clamp(18px,2.6vw,36px);align-items:center}
+.stp{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.stp button{width:100%;text-align:left;border:0;background:none;color:#a9c0d9;font:600 19px/1.3 "Source Serif 4",Georgia,serif;padding:10px 0 10px 18px;border-left:3px solid #3d608a;cursor:pointer;display:block;min-height:44px;position:relative}
+.stp button:hover{color:#fff}.stp [aria-current=true]{color:#fff;font-size:23px}
+.stp button::before{content:"";position:absolute;left:-3px;top:0;width:3px;height:calc(var(--p,0)*100%);background:#e0a24c}
+.stp span{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s;font:400 17px/1.45 "Source Sans 3","Segoe UI",sans-serif;color:#d3dfec}.stp span i{overflow:hidden;font-style:normal}.stp [aria-current=true] span{grid-template-rows:1fr}
+.sc{position:relative;height:440px;background:radial-gradient(circle at 30% 20%,#234b76,#183555 70%);border-radius:8px;overflow:hidden;font-size:17px;line-height:1.4}
+.sc p{margin:0}.sc small{font-size:15px}
+.g{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;padding:26px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;pointer-events:none}.g.in{opacity:1;visibility:visible}.g.rt{justify-items:end;padding-right:5%}
+.g [data-b]{opacity:0;transform:translateY(10px);transition:opacity .35s,transform .45s}.g .hit{opacity:1;transform:none}.g [data-b].st{opacity:1;transform:none}
+.pn{background:#fff;color:#15202e;border-radius:10px;padding:20px 22px;box-shadow:0 22px 44px -20px #000d;width:min(100%,560px);display:grid;gap:11px;text-align:left}.pn>p:first-child{font-weight:700;font-size:18px}
+.tk2{display:flex;gap:11px;align-items:center;font-weight:600;line-height:1.3;color:#5d6b7b;transition:color .3s!important}.tk2::before{content:"✓";flex:none;width:25px;height:25px;border-radius:50%;border:2px solid #cfd7e0;color:#fff;display:grid;place-items:center;font-size:14px;transition:.3s}.tk2.hit{color:#15202e}.tk2.hit::before{background:#1d7a48;border-color:#1d7a48}
+.bdg{border-radius:99px;padding:3px 12px;font-size:15px;font-weight:700;white-space:nowrap}.bdg.ok3{background:#d9f2e3;color:#135c35}.bdg.am{background:#fdf0d5;color:#7a4c06}.bdg.rd{background:#fbe3e0;color:#a32a1d}
+.fctl{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:16px;color:#c4d6e8}.fctl button,.mctl .pl{width:44px;height:44px;border-radius:50%;border:1.5px solid #ffffff80;background:none;cursor:pointer;flex:none;display:grid;place-items:center;padding:0}
+.pl::before{content:"";width:12px;height:14px;border:solid #fff;border-width:0 4px}.pl.go::before{width:0;height:0;border-color:#0000 #0000 #0000 #fff;border-width:8px 0 8px 13px;margin-left:4px}.fctl button:hover{background:#ffffff26}
+.fctl .nx{border:0;margin-left:-8px}.fctl .pv{margin-left:auto}.nx::before{content:"";width:11px;height:11px;border-top:2.5px solid #fff;border-right:2.5px solid #fff;transform:rotate(45deg)}.pv::before{transform:rotate(-135deg)}
+.film :focus-visible{outline-color:#ffd79a}.still *,.still *::before,.still *::after{transition:none!important;animation:none!important}
+.figs{display:flex;flex-wrap:wrap;gap:18px 56px;margin:28px 0 0}.figs div{max-width:19em}.figs dt{font:600 30px/1.1 "Source Serif 4",Georgia,serif;color:var(--navy);letter-spacing:-.015em}.figs dd{color:var(--soft);font-size:17px;line-height:1.4;margin-top:5px}
+
+/* AI agents */
+.msgs{display:grid;gap:9px;width:min(100%,560px)}.msgs p{background:#fff;color:#33475c;border-radius:8px;padding:9px 15px;transition:.45s;line-height:1.35}.msgs b{display:block;font-size:15px;color:#4d5b6c}
+#ag.b1 .msgs p:not(.nd2){opacity:.28;transform:scale(.97)}#ag.b1 .msgs .nd2{box-shadow:0 0 0 3px #e0a24c;color:#15202e;font-weight:600}
+.cq{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 0;border-top:1px solid #e3e8ee}.cq small{color:#4d5b6c;grid-column:1}.cq .bdg{grid-column:2;grid-row:1/3}.cq b{font-weight:600}
+.tkt li{padding-left:4px}.tkt ol{margin:0;padding-left:22px;display:grid;gap:8px}.lbl2{font-size:15px;font-weight:700;color:#1E4FB4}
+.typ{position:relative;border:1.5px solid #cfd7e0;border-radius:8px;padding:14px 16px;font-size:18px;line-height:1.5}.typ span{clip-path:inset(0 100% 0 0);transition:clip-path 1.2s linear;display:block}#ag.b1 .typ span{clip-path:inset(0)}#ag.b1 .typ span+span{transition-delay:.6s}
+.sendr{display:flex;gap:12px;align-items:center}.sendb{background:#1E4FB4;color:#fff;font-weight:700;border-radius:7px;padding:10px 24px;transition:.2s}#ag.b2 .sendb{transform:scale(.93);background:#153a87}#ag.b3 .sendb{transform:none;background:#1d7a48}.sendb::after{content:"Send"}#ag.b3 .sendb::after{content:"Sent ✓"}
+.pos{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;border:1.5px solid #e0e6ec;border-radius:8px;padding:10px 15px}.pos small{color:#4d5b6c}.pos .bdg{grid-column:2;grid-row:1/3}
+.stop{border-top:6px solid #c4392b}.vs{display:grid;gap:6px;margin-top:2px}.vs div{display:flex;justify-content:space-between;font-weight:600}.vs span{display:block;height:26px;border-radius:4px;background:#8fa9c4}.vs .big2{background:#c4392b;width:10%;transition:width .9s cubic-bezier(.3,.1,.2,1)}#ag.b1 .vs .big2{width:100%}
+
+/* auctions */
+.wk{position:absolute;left:25%;top:50%;width:212px;transform:translate(-50%,-50%);transition:left .75s cubic-bezier(.5,.05,.2,1),top .75s cubic-bezier(.5,.05,.2,1),width .75s cubic-bezier(.5,.05,.2,1);z-index:3}
+.wk img,.pt img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}.wk img{border:solid #6b4a2c;border-width:clamp(3px,.55vw,8px);border-radius:3px;box-shadow:0 0 0 1px #3d2915,0 22px 34px -12px #000c}.pt img{border:4px solid #fff;border-radius:2px;box-shadow:0 10px 18px -8px #000b}
+.wrap{position:absolute;inset:-6px;background:linear-gradient(100deg,#0000 49.4%,#a88457 49.4% 50.2%,#0000 50.2%),linear-gradient(#cda777,#bb9361);border-radius:3px;clip-path:inset(0 0 100% 0);transition:clip-path .6s;display:grid;place-items:center}#au[data-s="1"].b1 .wrap{clip-path:inset(0)}
+.wrap i{display:block;width:60%;height:42%;background:repeating-linear-gradient(90deg,#111 0 2px,#fff 2px 4px,#111 4px 5px,#fff 5px 8px,#111 8px 11px,#fff 11px 13px) center/82% 46% no-repeat #fff;border-radius:2px;transform:scale(1.7);opacity:0;transition:.35s}#au[data-s="1"].b2 .wrap i{transform:none;opacity:1}
+.beam{position:absolute;left:-9%;right:-9%;top:0;height:3px;background:#ff5a4f;box-shadow:0 0 16px 4px #ff5a4fa6;opacity:0}#au[data-s="2"] .beam{animation:beam 1.1s .45s ease-in-out both}@keyframes beam{0%{top:0;opacity:0}12%,88%{opacity:1}100%{top:100%;opacity:0}}
+.flash{position:absolute;inset:-6px;background:#fff;opacity:0}#au[data-s="2"].b3 .flash{animation:fl .5s ease-out,fl .5s .4s ease-out}@keyframes fl{0%{opacity:0}25%{opacity:.9}100%{opacity:0}}
+.wk::after,.pt::after{content:"✓";position:absolute;right:-10px;top:-10px;width:28px;height:28px;border-radius:50%;background:#1d7a48;border:2px solid #fff;color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700;opacity:0;transform:scale(.4);transition:.3s}#au[data-s="5"] .wk::after,#au[data-s="5"] .pt::after{opacity:1;transform:none;transition-delay:.65s}
+#au .rt .pn{width:47%}.opt2{border:1.5px solid #cfd7e0;border-radius:7px;padding:10px 13px;font-weight:600;transition:.3s}#au.b1 .opt2.y{border-color:#14304f;background:#14304f;color:#fff}
+.lab3{padding:0!important;overflow:hidden;gap:0!important;border-radius:5px!important}.lab3 b{background:#000;color:#fff;padding:9px 16px;font-size:15px}.lab3 strong{font-size:34px;line-height:1.1;padding:15px 16px 0}.lab3 i{height:58px;margin:9px 16px;background:repeating-linear-gradient(90deg,#111 0 2px,#fff 2px 4px,#111 4px 5px,#fff 5px 8px,#111 8px 11px,#fff 11px 13px)}.lab3 small{padding:0 16px 14px;color:#333}
+.shots{display:flex;gap:10px}.shots span{width:62px;height:62px;border:4px solid #fff;box-shadow:0 0 0 1px #c5ced8;border-radius:3px;background:url(art.webp) center/cover}.shots span+span{background:repeating-linear-gradient(90deg,#d9c7a8 0 14px,#c9b48d 14px 16px)}
+.g.tr{padding:11% 7% 8%;align-content:stretch;justify-items:stretch;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:10px}.tr u{text-decoration:none;border:1.5px solid #4a6f9a;border-radius:6px;background:#132e4c;font-size:14px;line-height:1.3;color:#b4c9df;padding:4px 8px;transition:.35s}.tr u.f{background:linear-gradient(#6a8cb359,#6a8cb359) center/38% 44% no-repeat #132e4c}
+#au[data-s="3"].b1 .t,#au[data-s="4"] .t{border-color:#e0a24c;color:#ffd79a;box-shadow:0 0 0 3px #e0a24c4d}#au[data-s="4"].b1 .tr u:not(.t){opacity:.35}
+.g.sell2{align-content:center;justify-items:end;padding-right:5%}.sell2 .pn{width:49%!important;gap:7px}.bid{font:600 46px/1.1 "Source Serif 4",Georgia,serif;height:1.15em;overflow:hidden}.bid span{display:block;transition:transform .45s cubic-bezier(.4,0,.2,1);white-space:pre-line}#au.b1 .bid span{transform:translateY(-33.33%)}#au.b2 .bid span{transform:translateY(-66.66%)}
+#au[data-s="3"] .wk,#au[data-s="4"] .wk{left:32.8%;top:52.5%;width:66px}#au[data-s="3"].b0 .wk{left:25%;top:50%;width:212px}#au[data-s="4"].b4 .wk{left:26%;top:47%;width:186px}
+.rl2{position:absolute;left:14%;right:14%;top:50%;height:3px;margin-top:-1.5px;background:#4a6f9a}.rl2::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .7s cubic-bezier(.5,.05,.2,1)}
+.nd{position:absolute;top:50%;transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;background:#1b3c60;border:3px solid #8fb0d3}.nd b{position:absolute;top:24px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:16px;text-shadow:0 0 6px #1a3a5e,0 0 6px #1a3a5e}.nd.h{background:#e0a24c;border-color:#e0a24c;box-shadow:0 0 0 8px #e0a24c40}.nd.h b{color:#ffd79a;font-size:18px}
+.lnt{position:absolute;left:4%;font-size:15px;font-weight:600;color:#c4d6e8}.lnt.u1{top:4.5%}.lnt.u2{bottom:4%}.fin{position:absolute;right:4%;top:4%}
+.pt{position:absolute;top:27%;width:80px;transform:translate(-50%,-50%);transition:left .75s cubic-bezier(.5,.05,.2,1)}#au[data-s="5"] .wk{top:77%;width:88px}
+#au[data-s="5"] .wk,.pt{left:14%}#au[data-s="5"].b1 .wk,#au[data-s="5"].b1 .pt{left:38%}#au[data-s="5"].b2 .wk,#au[data-s="5"].b2 .pt{left:62%}#au[data-s="5"].b3 .wk,#au[data-s="5"].b3 .pt{left:86%}
+#au[data-s="5"].b1 .rl2::after{transform:scaleX(.334)}#au[data-s="5"].b2 .rl2::after{transform:scaleX(.667)}#au[data-s="5"].b3 .rl2::after{transform:none}
+
+/* frame supply */
+.fcst{width:min(100%,600px);display:grid;gap:14px}.fcst>p{font-weight:700;font-size:18px}#dem{height:236px;display:flex;align-items:flex-end;gap:10px;border-bottom:2px solid #8fb0d3}#dem i{flex:1;height:calc(var(--h)*1%/1.62);background:#dbe6f1;border-radius:4px 4px 0 0;position:relative}
+#dem .fc{background:#e0a24c;opacity:1;transform:scaleY(0);transform-origin:bottom;transition:transform .7s cubic-bezier(.3,.1,.2,1)}#dem .fc.hit{transform:none}#dem .fc:nth-child(8){transition-delay:.12s}#dem .fc:nth-child(9){transition-delay:.24s}#dem s{position:absolute;left:0;right:0;bottom:100%;height:26%;border:2px dashed #ffd79a;border-bottom:0;border-radius:4px 4px 0 0}
+.lgd{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:16px}.lgd span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:8px;vertical-align:-2px;background:var(--c)}.lgd .ds::before{background:none;border:2px dashed #ffd79a}
+.skl{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 7.4em;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #e3e8ee}.skl b{font-weight:600}.skl small{display:block;color:#4d5b6c}.mtr{height:9px;border-radius:5px;background:#e6ebf0;overflow:hidden}.mtr u{display:block;height:100%;background:#1d7a48;border-radius:5px;transition:.8s}
+.sw2{position:relative;height:30px}.sw2 span{position:absolute;inset:0;border-radius:99px;font-size:14px;font-weight:700;display:grid;place-items:center;transition:.35s;background:#e7ecf1;color:#43525f}.sw2 span+span{background:#dbe8fe;color:#1647a8;opacity:0}
+#su.b1 .low .sw2 span+span{opacity:1}#su.b1 .low u{width:12%!important;background:#c4392b}
+.stamp{justify-self:start}
+.rte{width:min(100%,620px);display:grid;gap:34px}.way{position:relative;height:74px;margin:0 6px}.way::before{content:"";position:absolute;left:0;right:0;top:26px;height:3px;background:#4a6f9a}.way::after{content:"";position:absolute;left:0;top:26px;height:3px;width:0;background:#e0a24c;transition:width 2.6s linear}#su[data-s="3"].b1 .way::after{width:100%}
+.way b{position:absolute;top:44px;font-size:17px}.way b:last-of-type{right:0}.way i{z-index:1;position:absolute;top:18px;width:19px;height:19px;border-radius:50%;background:#fff}.way i:last-of-type{right:0}
+.shp{position:absolute;left:0;top:-6px;width:62px;margin-left:-14px;transition:left 2.6s linear;z-index:2}#su[data-s="3"].b1 .shp{left:calc(100% - 74px)}
+.g .cq2{font-weight:700;font-size:20px;text-align:center}.rte{gap:16px!important}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.cmp>div{border:1.5px solid #4a6f9a;border-radius:10px;padding:16px 18px;min-height:148px;display:grid;gap:12px;align-content:start;justify-items:start;background:#132e4c}.cmp small{font-size:17px;font-weight:600;color:#c4d6e8}.cmp .now{border-color:#e0a24c;box-shadow:0 0 0 3px #e0a24c40}.cmp .now small{color:#ffd79a}
+.coins{display:flex}.coins i{width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6cf8c,#d9963c);border:2px solid #fbe3b6;box-shadow:0 3px 8px #0006;color:#5a3608;font:700 23px/1 "Source Serif 4",Georgia,serif;display:grid;place-items:center}.coins i+i{margin-left:-6px}
+.sits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;width:min(100%,600px)}.sits div{background:#132e4c;border:1.5px solid #4a6f9a;border-radius:8px;padding:14px 16px;transition:.4s}.sits b{display:block;font:600 34px/1.15 "Source Serif 4",Georgia,serif}.sits small{color:#c4d6e8}.sits .ny{position:relative}.sits .ny b+b{position:absolute;left:16px;top:var(--t,0);opacity:0}
+#su[data-s="4"].b2 .ny{background:#fff;color:#15202e;border-color:#e0a24c;box-shadow:0 0 0 3px #e0a24c80}#su[data-s="4"].b2 .ny small{color:#4d5b6c}.cnt2::after{content:"18"}#su[data-s="4"].b2 .cnt2::after{content:"138"}
+.shc{display:flex;gap:16px;align-items:center;justify-content:space-between;width:min(100%,600px);margin-bottom:18px}.shc .bdg::after{content:"In transit"}#su[data-s="4"].b1 .shc .bdg{background:#d9f2e3;color:#135c35}#su[data-s="4"].b1 .shc .bdg::after{content:"Delivered"}
+
+/* print sale tracker with a day slider */
+.mctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:18px 0 16px}.mctl .pl{border-color:#14151A;background:#14151A}.mctl .pl:hover{background:#3a3c45}.mctl output{font:600 19px "IBM Plex Mono",Consolas,monospace;width:8.2em}
+.mctl input{flex:1 1 220px;-webkit-appearance:none;appearance:none;height:44px;background:none;margin:0;cursor:pointer}.mctl input::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(90deg,#C0392B calc(var(--v,0)*100%),#c3c7d0 0)}.mctl input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#C0392B;border:4px solid #fff;box-shadow:0 1px 6px #0006;margin-top:-9px}.mctl input::-moz-range-track{height:8px;border-radius:4px;background:#c3c7d0}.mctl input::-moz-range-progress{height:8px;border-radius:4px;background:#C0392B}.mctl input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#C0392B;border:4px solid #fff}
+.mtot{display:flex;gap:8px;align-items:baseline;font-size:17px;margin-bottom:8px}.mtot b{font-size:34px;letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums}.mtb{height:12px;border-radius:6px;background:#cdd1d9;overflow:hidden;margin-bottom:18px}.mtb u{display:block;height:100%;background:#C0392B;transition:width .3s}
+.mc strong{font-variant-numeric:tabular-nums}.mc text{font-size:13px;fill:#565b66}.mc .pc{min-width:6.4em;text-align:center}
+.mg .cap2{font-size:14px;color:#565b66;margin-top:14px}
+.more2 summary{cursor:pointer;font-weight:600;font-size:17px;padding:12px 0;min-height:44px;color:var(--navy);text-decoration:underline;text-underline-offset:4px}.more2{margin-top:18px}
+.jump{display:flex;flex-wrap:wrap;gap:4px 26px;margin:-14px 0 30px;padding:0;list-style:none}.jump a{display:inline-block;padding:10px 0;font-weight:600;color:var(--navy)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(28px,4vw,64px)}.trio .n{font-size:clamp(34px,3.6vw,48px);line-height:1;font-weight:600;margin-bottom:12px}.trio h3{font-size:22px;margin-bottom:8px}
+.sub2{margin:clamp(40px,5vw,60px) 0 8px}.sub2+p{color:var(--soft);max-width:44em;margin-bottom:22px}
+.cov{font-size:18px;margin:30px 0 14px}.cover{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 34px;font-size:17px;line-height:1.5;color:var(--soft)}.cover b{display:block;color:var(--ink)}.cover li{border-top:2px solid var(--navy);padding-top:12px}
+@media(max-width:980px){.cover{grid-template-columns:repeat(2,minmax(0,1fr))}.trio{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.cover{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+.fgrid{grid-template-columns:minmax(0,1fr);gap:14px}.stp{gap:0;align-items:start}.stp li{grid-area:1/1}.stp button{opacity:0;visibility:hidden;pointer-events:none;border:0;padding:0;min-height:5em}.stp button::before{display:none}.stp [aria-current=true]{opacity:1;visibility:visible;font-size:22px}.stp span,.stp [aria-current=true] span{transition:none}
+.sc{height:430px;margin-inline:-4px;font-size:16px}.g{padding:14px}.pn{padding:15px 16px;gap:9px}.typ{font-size:16px}.msgs p{padding:7px 12px}
+.wk{left:50%;top:25%;width:136px}.g.rt,.g.sell2{align-content:end;justify-items:stretch;padding:14px}#au .rt .pn,.sell2 .pn{width:auto!important}#au[data-s="0"] .wk{top:17%;width:104px}#au[data-s="2"] .wk{top:19%;width:112px}.opt2{padding:7px 12px}.lab3{margin-inline:10%}.lab3 strong{font-size:26px;padding-top:9px}.lab3 i{height:38px;margin-block:6px}
+.g.tr{padding:8% 4%;gap:7px}.tr u{font-size:13px;padding:3px 5px}#au[data-s="3"] .wk,#au[data-s="4"] .wk{left:32.2%;top:52%;width:46px}#au[data-s="3"].b0 .wk{left:50%;top:25%;width:136px}#au[data-s="4"].b4 .wk{left:50%;top:26%;width:134px}.bid{font-size:36px}
+.nd b{font-size:13px}.nd.h b{font-size:15px}#au[data-s="5"] .wk{width:66px;left:14%;top:77%}#au[data-s="5"].b1 .wk{left:38%}#au[data-s="5"].b2 .wk{left:62%}#au[data-s="5"].b3 .wk{left:86%}.pt{width:60px}.fin{right:auto;left:4%;top:auto;bottom:10%;font-size:13px}.wk::after,.pt::after{right:-8px;top:-8px;width:23px;height:23px}
+.skl{grid-template-columns:minmax(0,1fr) 7em}.skl .mtr{display:none}.sits{grid-template-columns:repeat(2,minmax(0,1fr))}#dem{gap:6px;height:200px}.cmp{gap:10px}.cmp>div{padding:12px;min-height:138px}.cmp small{font-size:15px}.coins i{width:36px;height:36px;font-size:18px}.coins i+i{margin-left:-9px}.pos .bdg,.cq .bdg{font-size:13px;padding:2px 9px}.pos{padding:8px 12px}.pos:last-child{display:none}.figs{gap:18px 34px}.jump{margin-top:-20px}}
+@media(prefers-reduced-motion:reduce){.sc *{transition:none!important;animation:none!important}}
+
+.dark{background:var(--navy);color:#fff}.dark p{color:#dbe5f0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(36px,6vw,96px)}
+.two .n{font-size:clamp(34px,3.6vw,48px);line-height:1;font-weight:600;margin-bottom:12px}.two h3{font-size:22px;margin-bottom:8px}
+
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:8px 48px;border-top:1px solid var(--line);padding-block:26px}
+.job:first-of-type{margin-top:30px}.job h3{font-size:22px}.job span{color:var(--soft)}
+.job ul{margin:0;padding-left:20px;display:grid;gap:6px}.job li::marker{color:var(--oak)}
+.end{background:#eef2f6}.end .acts{margin-top:26px}.end p{margin-top:12px;max-width:36em;color:var(--soft)}
+footer{font-size:15px;color:var(--soft);padding-block:24px}
+@media(max-width:960px){
+.job,.two{grid-template-columns:minmax(0,1fr)}
+.res dl{grid-template-columns:repeat(2,minmax(0,1fr))}.res dl>div:nth-child(3){border-left:0;padding-left:0}.res dl>div:nth-child(n+3){border-top:1px solid var(--line)}
+.top{display:block;min-height:0}.hero{padding-bottom:0}.hero>*{max-width:36rem}
+.top .shot{position:relative;display:block;width:100%;height:min(118vw,620px);object-fit:cover;object-position:78% 100%;order:3;margin-top:-6px;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%)}
+.top{display:flex;flex-direction:column}
+}
+@media(max-width:480px){body{font-size:17px}nav b{width:100%}nav{gap:0 22px}.hero p{font-size:18px}.res div div{padding-block:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-
-<header class="site-nav">
-  <div class="wrap">
-    <a class="nav-mark" href="#top">TAHA SHAIKH <span class="tick">/</span> OPS</a>
-    <nav class="nav-links">
-      <a href="#work">Work</a>
-      <a href="#approach">How I work</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
+<div class="top" id="top">
+<img class="shot" src="hero.webp" alt="Taha Shaikh, smiling with his arms folded, leaning against a counter in a blue shirt and glasses">
+<div class="in"><nav aria-label="Main"><b>Taha Shaikh</b><a href="#work">Work</a><a href="#career">Career</a><a href="resume.pdf">Resume</a><a href="#contact">Contact</a></nav></div>
+<header class="in hero">
+  <h1>I run global operations, and build the AI that keeps them lean</h1>
+  <p><strong>Head of Operations at The Printspace</strong>, a global bespoke <span style="white-space:nowrap">fine-art</span> production company. I manage everything from order to delivery across four sites, work directly with clients, and turn slow manual work into systems that run themselves.</p>
+  <div class="acts"><a class="btn main" href="#work">See my work</a><a class="btn" href="resume.pdf">Resume</a><a class="btn" href="https://www.linkedin.com/in/taha-s-16212a88/">LinkedIn</a></div>
+  <div class="sites" aria-label="Local time at each site"><div><b>New York</b><span data-tz="America/New_York"></span></div><div><b>Texas</b><span data-tz="America/Chicago"></span></div><div><b>UK</b><span data-tz="Europe/London"></span></div><div><b>Germany</b><span data-tz="Europe/Berlin"></span></div></div>
 </header>
+</div>
 
-<main id="top">
+<section class="res" aria-label="Key results"><div class="in"><dl>
+  <div><div style="padding:0"><dt>140,000+</dt><dd>orders shipped a year</dd></div></div>
+  <div><div style="padding:0"><dt>5 to 2</dt><dd>people in the operations team, when it was due to grow to 7</dd></div></div>
+  <div><div style="padding:0"><dt>75%</dt><dd>lower freight cost per frame to the US</dd></div></div>
+  <div><div style="padding:0"><dt>$200k</dt><dd>Magnum Photos project led as the main client contact</dd></div></div>
+</dl></div></section>
 
-  <!-- ================= HERO ================= -->
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-eyebrow">Head of Operations · The Printspace · Germany / UK / USA</div>
-      <h1>The operations leader who <em>ships his own software.</em></h1>
-      <p class="hero-sub">
-        I run end-to-end fulfilment for a global fine-art printing company, and I build the
-        <strong>AI automations, dashboards and forecasting systems</strong> that keep a lean team ahead
-        of the volume. Operations is the job. Building the tooling is how I do it better than a bigger team could.
-      </p>
+<main class="in pad" id="work">
+  <h2 style="margin-bottom:34px">Selected work</h2>
+  <ul class="jump"><li><a href="#agents">AI agents</a></li><li><a href="#auctions">Auctions</a></li><li><a href="#supply">Supply chain and BigOps</a></li><li><a href="#magnum">Magnum Photos</a></li></ul>
 
-      <div class="stats">
-        <div class="stat">
-          <div class="stat-num"><span class="cnt" data-count="3">3</span></div>
-          <div class="stat-label">Production branches, run end to end</div>
+  <article class="piece" id="agents">
+    <div class="ph"><h3>AI agents that let two people do the work of five</h3>
+      <div><p>Every operations team loses hours to chasing: who replied, what shipped, which purchase order looks wrong. I built AI agents that do the chasing all day, check their facts in the live systems, and bring me only what needs a decision.</p></div></div>
+    <div class="film" id="ag"><div class="fgrid"><ol class="stp" aria-label="What the agents do"></ol>
+      <div class="sc" role="img" aria-label="Animation of the AI agents at work. Six Slack messages arrive and three are picked out as needing action. The agent checks each one in the live systems and closes two that are already done. The third becomes a ticket with a three-step plan and a drafted reply, which is then sent. A second agent approves four routine purchase orders, and stops one for 5,000 mailing tubes because the usual order is 500.">
+        <div class="g" data-on="0"><div class="msgs"><p class="nd2"><b>Germany dispatch</b>Customs are asking for an invoice on a parcel</p><p><b>New York</b>Morning all, two vans in already</p><p class="nd2"><b>Client support</b>Has the Atelier North reprint gone out?</p><p><b>UK studio</b>The new paper profiles are live</p><p class="nd2"><b>New York</b>Can someone book Friday’s pallet?</p><p><b>Texas</b>Great numbers yesterday, team</p></div></div>
+        <div class="g" data-on="1"><div class="pn"><p>Checked in the live systems</p>
+          <div class="cq"><b>Has the reprint gone out?</b><small data-b="1">Shipped yesterday, tracking found</small><span class="bdg ok3" data-b="1">Closed</span></div>
+          <div class="cq"><b>Is Friday’s pallet booked?</b><small data-b="2">Collection confirmed</small><span class="bdg ok3" data-b="2">Closed</span></div>
+          <div class="cq"><b>Has customs got the invoice?</b><small data-b="3">Not sent yet</small><span class="bdg am" data-b="3">Needs me</span></div></div></div>
+        <div class="g" data-on="2"><div class="pn tkt"><p>Customs need an invoice to release a parcel</p><span class="lbl2">The plan</span><ol><li data-b="1">Download the commercial invoice from the order.</li><li data-b="2">Check the value matches the customs form.</li><li data-b="3">Send it to the courier and note the reference.</li></ol></div></div>
+        <div class="g" data-on="3"><div class="pn"><p>Suggested reply</p><div class="typ"><span>Thanks for flagging. The invoice is with</span><span>the courier now, so it should clear today.</span></div><div class="sendr"><span class="sendb"></span><small>Nothing is sent without me</small></div></div></div>
+        <div class="g" data-on="4"><div class="pn"><p>Purchase orders this morning</p>
+          <div class="pos"><b>PO-1178 · Printer paper</b><small>Ordering 4 rolls, usually 4</small><span class="bdg ok3" data-b="1">Approved</span></div><div class="pos"><b>PO-1179 · A3 oak frames</b><small>Ordering 60, usually 40 to 80</small><span class="bdg ok3" data-b="2">Approved</span></div><div class="pos"><b>PO-1180 · Packing tape</b><small>Same supplier, same price</small><span class="bdg ok3" data-b="3">Approved</span></div><div class="pos"><b>PO-1181 · Ink</b><small>Ordering 12, usually 12</small><span class="bdg ok3" data-b="4">Approved</span></div></div></div>
+        <div class="g" data-on="5"><div class="pn stop"><p>Stop and check: PO-1182, mailing tubes</p><div class="vs"><div>Usual order<b>500 tubes</b></div><span style="width:10%"></span><div>This order<b>5,000 tubes</b></div><span class="big2"></span></div><p data-b="2">It looks like 500 tubes went in as 500 packs of 10.</p><span class="bdg rd stamp" data-b="3">Held for a person to check</span></div></div>
+      </div></div></div>
+    <dl class="figs"><div><dt>80+ hours</dt><dd>of manual work saved every week</dd></div><div><dt>200+</dt><dd>purchase orders approved in the first 3 months, with anything odd passed to a person</dd></div><div><dt>5 to 2</dt><dd>people in the team, when it was due to grow to 7</dd></div></dl>
+    <details class="more2"><summary>See the desk I run it from</summary>
+      <div class="shell"><div class="win desk"><div class="dtop"><b class="dl">Ticket Desk</b><span class="u"><b>2</b> urgent</span><span class="c"><b>5</b> with a plan</span><span class="f"><b>1</b> stock alert</span><span class="sw">Last sweep 14:30</span></div>
+      <div class="dgrid"><div class="rail"><small>VIEWS</small><i class="on">Needs me<em>8</em></i><i>Waiting<em>5</em></i><i>Done<em>31</em></i><small>SOURCES</small><i>Slack<em>5</em></i><i>Stand-up<em>2</em></i><i>Frames<em>1</em></i></div>
+        <div class="queue">
+          <div class="row urgent cur"><p class="r1"><b>T-0412</b><span class="tg sl">Slack</span><span class="tg ur">Urgent</span><span class="ag">1h</span></p><p class="r2">Courier needs an invoice before customs will release a parcel</p><p class="r3">Dispatch · Germany</p></div>
+          <div class="row soon"><p class="r1"><b>FR-UK-118</b><span class="tg fr">Frames</span><span class="ag">2h</span></p><p class="r2">A3 oak frames run out in 6 days at this week’s pace</p><p class="r3">Purchasing · UK</p></div>
+          <div class="row"><p class="r1"><b>SU-0087</b><span class="tg su">Stand-up</span><span class="ag">5h</span></p><p class="r2">Confirm the pallet collection time with the New York team</p><p class="r3">Logistics · New York</p></div>
+          <div class="row"><p class="r1"><b>T-0409</b><span class="tg sl">Slack</span><span class="ag">1d</span></p><p class="r2">Client asks if two orders can ship together</p><p class="r3">Client support · UK</p></div>
         </div>
-        <div class="stat">
-          <div class="stat-num"><span class="cnt" data-count="1429" data-format="comma">1,429</span></div>
-          <div class="stat-label">Orders flowing through ops each month</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num"><span class="cnt" data-count="80">80</span><span class="unit">+</span></div>
-          <div class="stat-label">Hours of manual work automated, weekly</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num"><span class="unit">$</span><span class="cnt" data-count="30" data-suffix="k">30k</span><span class="unit">+</span></div>
-          <div class="stat-label">Saved per year by one forecasting system</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num"><span class="cnt" data-count="60">60</span><span class="unit">%</span></div>
-          <div class="stat-label">Leaner ops team, same output (5 to 2)</div>
-        </div>
-      </div>
+        <div class="tick"><p class="r1"><b>T-0412</b><span class="tg sl">Slack</span><span class="tg op">Open</span></p><h5>Courier needs an invoice before customs will release a parcel</h5>
+          <div class="plan"><small>THE PLAN</small><ol><li>Download the commercial invoice from the order.</li><li>Check the value matches the customs form.</li><li>Send it to the courier and note the reference here.</li></ol><span class="stb">Start in Claude</span></div>
+          <div class="reply"><small>SUGGESTED REPLY</small><p>Thanks for flagging. I have the invoice and I’m sending it to the courier now. I’ll confirm here once it’s released.</p><span>Send</span><span>Edit</span><span>Copy</span></div></div></div></div></div>
+    </details>
+    <p class="cap">Shown with example data.</p>
+  </article>
+  <article class="piece" id="auctions">
+    <div class="ph"><h3>One process for prints and auctioned originals</h3>
+      <div><p>When the company began auctioning original artworks, its whole process was built for printing. An original can’t be reprinted, so losing or damaging one isn’t an option.</p>
+      <p>I designed the full process, from the artist sending the work to the buyer receiving it. Instead of building a second system, I generalised the one we had, so anything we store can run through it, printed or not.</p></div></div>
+    <div class="film" id="au"><div class="fgrid"><ol class="stp" aria-label="Steps in the auction process"></ol>
+      <div class="sc" role="img" aria-label="Animation of one painting going through the process. The artist picks Send to our studio. The painting is wrapped and labelled with a barcode. It is scanned, checked and photographed on arrival, then stored in tray S-17 while bidding rises to 850 pounds. Once it is sold and paid, the team collects it from that tray. After a second check it is In Hand, and moves through dispatch to delivery alongside a print.">
+        <div class="g rt" data-on="0"><div class="pn"><p>Who arranges delivery?</p><span class="opt2">I will arrange it</span><span class="opt2">We arrange it</span><span class="opt2 y">Send to our studio</span><small data-b="2">Send by 28 January 2027</small></div></div>
+        <div class="g rt" data-on="1"><div class="pn lab3"><b>INBOUND STOCK</b><strong>QH-L07</strong><i></i><small>Lot 7 · Low Tide, Evening</small></div></div>
+        <div class="g rt" data-on="2"><div class="pn"><p>Quality check</p><span class="tk2 st" data-b="1">It’s the artwork in the listing</span><span class="tk2 st" data-b="2">No damage in transit</span><span class="tk2 st" data-b="3">Front and back photographed</span><div class="shots" data-b="4"><span></span><span></span></div></div></div>
+        <div class="g tr" data-on="3 4" id="trays"></div>
+        <div class="g sell2" data-on="4"><div class="pn"><small>Low Tide, Evening · highest bid</small><div class="bid"><span>£400
+£620
+£850</span></div><span class="bdg ok3 stamp" data-b="3">Sold and paid</span><p data-b="4"><b>Take it from tray S-17</b></p></div></div>
+        <div class="g" data-on="5"><span class="lnt u1">Prints: printed by us</span><span class="lnt u2">Originals: received from the artist</span><span class="bdg am fin" data-b="4">One order list, same checks</span><div class="rl2"></div><div class="nd h" style="left:14%"><b>In Hand</b></div><div class="nd" style="left:38%"><b>In dispatch</b></div><div class="nd" style="left:62%"><b>Dispatched</b></div><div class="nd" style="left:86%"><b>Delivered</b></div><span class="pt"><img src="print.webp" alt=""></span></div>
+        <div class="wk"><img src="art.webp" alt=""><span class="wrap"><i></i></span><span class="beam"></span><span class="flash"></span></div>
+      </div></div></div>
+    <h4 class="cov">What the design covers</h4>
+    <ul class="cover"><li><b>Getting the work to us</b>The artist picks a studio and a send-by date, and prints a barcode label for each artwork.</li><li><b>Checking it in</b>A scan identifies the artwork. It’s checked against its listing, photographed front and back, and given a tray.</li><li><b>Picking it once it’s sold</b>The team is told which tray to go to, and checks the work again before packing.</li><li><b>When something goes wrong</b>Late or damaged works are flagged. If a sold work never arrives, the order is cancelled and the buyer refunded.</li></ul>
+    <p class="cap">Designed in December 2026. Shown with example data.</p>
+  </article>
+  <article class="piece" id="supply">
+    <div class="ph"><h3>A supply chain that sees shortages coming</h3>
+      <div><p>Running out of one frame size can stop hundreds of orders. Ordering too many ties up cash on the shelves. I connected forecasting, purchasing, freight and stock, so each site gets the right frames before it needs them.</p></div></div>
+    <div class="film" id="su"><div class="fgrid"><ol class="stp" aria-label="How frames are supplied"></ol>
+      <div class="sc" role="img" aria-label="Animation of a frame being reordered. Demand is forecast for the next three months with a safety margin. The stock list flags that 30 by 40 black frames in New York are about to run out, and suggests ordering 120. The purchase order is checked and approved. The frames travel from Europe to New York by sea, which costs 75% less per frame than flying them. When the shipment is delivered, stock in New York rises from 18 to 138.">
+        <div class="g" data-on="0"><div class="fcst"><p>30x40 black frame, demand by month</p><div id="dem"></div><p class="lgd"><span style="--c:#dbe6f1">Sold</span><span style="--c:#e0a24c">Forecast</span><span class="ds">Safety margin</span></p></div></div>
+        <div class="g" data-on="1"><div class="pn"><p>Stock list</p>
+          <div class="skl"><div><b>A4 oak frame</b><small>Germany</small></div><span class="mtr"><u style="width:78%"></u></span><span class="sw2"><span>HEALTHY</span></span></div>
+          <div class="skl low"><div><b>30x40 black frame</b><small>New York</small></div><span class="mtr"><u style="width:58%"></u></span><span class="sw2"><span>HEALTHY</span><span>REORDER</span></span></div>
+          <div class="skl"><div><b>50x50 white frame</b><small>UK</small></div><span class="mtr"><u style="width:66%"></u></span><span class="sw2"><span>HEALTHY</span></span></div>
+          <span class="bdg am stamp" data-b="2">Suggested order: 120 frames</span></div></div>
+        <div class="g" data-on="2"><div class="pn"><p>PO-1190 · 120 x 30x40 black frames</p><span class="tk2 st" data-b="1">Quantity in line with past orders</span><span class="tk2 st" data-b="2">Same price as last time</span><span class="tk2 st" data-b="3">Approved supplier</span><span class="bdg ok3 stamp" data-b="4">Approved</span></div></div>
+        <div class="g" data-on="3"><div class="rte"><div class="way"><svg class="shp" viewBox="0 0 62 40" aria-hidden="true"><path fill="#fff" d="M2 27h58l-6 11H9z"/><path fill="#e0a24c" d="M12 16h9v9h-9zM32 16h9v9h-9zM22 6h9v9h-9z"/><path fill="#8fa9c4" d="M22 16h9v9h-9zM12 6h9v9h-9zM32 6h9v9h-9z"/><path fill="#fff" d="M44 8h9v17h-9z"/></svg><i></i><i></i><b>Europe</b><b>New York</b></div>
+          <p class="cq2">What it costs to ship one frame</p>
+          <div class="cmp"><div data-b="1"><small>Before, by air</small><span class="coins"><i>$</i><i>$</i><i>$</i><i>$</i></span></div><div class="now" data-b="2"><small>Now, by sea</small><span class="coins"><i>$</i></span><span class="bdg ok3" data-b="3">75% cheaper</span></div></div></div></div>
+        <div class="g" data-on="4"><div class="shc"><b>Shipment SH-0142 · 120 frames</b><span class="bdg am"></span></div><div class="sits"><div><small>UK</small><b>52</b></div><div><small>Germany</small><b>96</b></div><div class="ny"><small>New York</small><b class="cnt2"></b></div><div><small>Texas</small><b>40</b></div></div></div>
+      </div></div></div>
+    <dl class="figs"><div><dt>75% lower</dt><dd>freight cost per frame to the US, saving $60k in 4 months</dd></div><div><dt>Up to $40k</dt><dd>saved a year by forecasting frame stock</dd></div><div><dt>Up to 25%</dt><dd>fewer shortages and less excess stock</dd></div></dl>
+    <h4 class="sub2" style="font:600 24px/1.2 'Source Serif 4',Georgia,serif">BigOps, where every site sees it all</h4>
+    <p>Orders, stock, staffing and drops used to live in separate systems and spreadsheets. BigOps puts them in one place. I shaped it around how our operations team works, and shipped features and fixes across stock, shipments and purchase orders.</p>
+    <div class="tabs" role="tablist" aria-label="BigOps screens" data-tabs="bo">
+      <button role="tab" id="bo-t1" aria-controls="bo-1" aria-selected="true">On-hold orders</button><button role="tab" id="bo-t2" aria-controls="bo-2" aria-selected="false">Stock list</button><button role="tab" id="bo-t3" aria-controls="bo-3" aria-selected="false">Hand-signed tracker</button><button role="tab" id="bo-t4" aria-controls="bo-4" aria-selected="false">Staff roster</button>
     </div>
-  </section>
-
-  <!-- ================= CONTEXT CALLOUT ================= -->
-  <section class="callout-section">
-    <div class="wrap">
-      <div class="callout">
-        <div class="callout-eyebrow">The environment I work in</div>
-        <p class="callout-text">
-          In 2026, The Printspace became one of the first companies to rebuild its
-          <em>entire production stack with AI</em>: customer ordering, internal production,
-          automated print files and relay systems, from scratch, with
-          <em>zero human-written code</em>. A build scoped in years, live in
-          <em>7 months</em>. That is the bar for tooling here. Everything below was built to it.
-        </p>
-      </div>
+    <div role="tabpanel" id="bo-1" aria-labelledby="bo-t1">
+      <p class="say">Every order that can’t move, grouped by client and then by reason, so it’s clear who needs chasing today.</p>
+      <div class="shell"><div class="win bo"><aside><b class="logo"><u></u><span>Big</span>Ops</b><i>Hand Signed Tracker</i><i>On-Hold Management</i><i class="sub">TPS Issues</i><i class="sub on">Client Issues</i><i class="sub">Setup Issues</i><i class="sub">Special Projects</i><i>Orders Pipeline</i><i>Shipments</i><i>Help Center</i></aside>
+        <div class="main"><h4>Client Issues</h4><p class="mut">Customer-side problems · 21 orders across 3 clients</p>
+          <div class="k3"><div><small style="--c:#C63030">OPEN</small><b>10</b><small>Not on a ticket</small></div><div><small style="--c:#D4A020">IN COMMS</small><b>11</b><small>On a ticket</small></div><div><small style="--c:#166534">RESOLVED</small><b>0</b><small>Reply resolves the order</small></div></div>
+          <div class="tl"><b>Default view</b><span class="gb">Grouped by Client → Reason</span><span>Filter</span><span>Sort</span><span>Group</span><span class="seg"><u class="on">All</u><u>UK</u><u>US</u><u>DE</u><u>TX</u></span></div>
+          <div id="ci"></div></div></div></div>
     </div>
-  </section>
-
-  <!-- ================= WORK ================= -->
-  <section class="section" id="work">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="index">01</span>
-        <h2>Selected work</h2>
-        <span class="count">5 case studies · visuals recreated with example data</span>
-      </div>
-
-      <!-- ========== CASE 1 · BIGOPS ========== -->
-      <article class="case">
-        <div class="case-copy">
-          <div class="case-kicker">
-            <span class="case-no">CS/01</span>
-            <div class="case-tags">
-              <span class="tag">Internal platform</span><span class="tag">Built solo</span><span class="tag">Used daily in 3 countries</span>
-            </div>
-          </div>
-          <h3>BigOps: an operations command center for three countries</h3>
-          <div class="case-block">
-            <h4>Problem</h4>
-            <p>Operational truth lived in five places: a legacy order system, Airtable, spreadsheets, inboxes and people's heads. Hundreds of stuck orders, 15 live campaigns, 100+ freelancers, and no single view of any of it.</p>
-          </div>
-          <div class="case-block">
-            <h4>What I built</h4>
-            <p>One platform where the team sees everything: campaigns, stuck orders, stock, staffing and spend across all three branches. <strong>AI reads each stuck order and suggests the reason</strong>, and it <strong>pulls from eleven systems automatically</strong> so nobody copies numbers between spreadsheets. I designed and built all of it myself.</p>
-          </div>
-          <div class="case-block">
-            <h4 class="impact-h">Impact</h4>
-            <p>Around 23 hours of manual reporting automated every week; twenty staff across three countries now work from one screen.</p>
-          </div>
-          <div class="case-metrics">
-            <span class="metric-chip"><b>9</b> modules</span>
-            <span class="metric-chip"><b>11</b> systems connected</span>
-            <span class="metric-chip"><b>~23 hrs</b>/week saved</span>
-          </div>
-        </div>
-        <div class="case-visual">
-          <div class="mock">
-            <div class="mock-bar">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="mock-title">bigops / operational-risk / drops</span>
-            </div>
-            <div class="mock-split">
-              <div class="mock-side">
-                <div class="side-item">Mission Control</div>
-                <div class="side-item active">Operational Risk</div>
-                <div class="side-item">Stock Tracker</div>
-                <div class="side-item">Staff Roster</div>
-                <div class="side-item">Cost Control</div>
-                <div class="side-item">T-Shirt Fulfilment</div>
-              </div>
-              <div class="mock-main">
-                <div class="kpis">
-                  <div class="kpi">
-                    <div class="k-label">On-hold orders</div>
-                    <div class="k-value"><span class="cnt" data-count="447">447</span></div>
-                    <div class="k-delta down">▼ 32 this week</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="k-label">Live drops</div>
-                    <div class="k-value"><span class="cnt" data-count="12">12</span></div>
-                    <div class="k-delta flat">3 closing soon</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="k-label">SLA breaches</div>
-                    <div class="k-value"><span class="cnt" data-count="6">6</span></div>
-                    <div class="k-delta up">▼ 4 vs last week</div>
-                  </div>
-                </div>
-                <table class="mock-table">
-                  <thead>
-                    <tr><th>Drop</th><th>Region</th><th>Status</th><th>Fulfilled</th><th></th></tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Meridian Series</td><td>UK</td><td><span class="pill green">On track</span></td>
-                      <td class="num">86%</td><td><div class="progress"><span style="--w:86%"></span></div></td>
-                    </tr>
-                    <tr>
-                      <td>Northlight Editions</td><td>DE</td><td><span class="pill amber">At risk</span></td>
-                      <td class="num">54%</td><td><div class="progress warn"><span style="--w:54%"></span></div></td>
-                    </tr>
-                    <tr>
-                      <td>Vireo Collection</td><td>US</td><td><span class="pill green">On track</span></td>
-                      <td class="num">78%</td><td><div class="progress"><span style="--w:78%"></span></div></td>
-                    </tr>
-                    <tr>
-                      <td>Paper Archive Vol. II</td><td>UK</td><td><span class="pill red">Breach</span></td>
-                      <td class="num">31%</td><td><div class="progress bad"><span style="--w:31%"></span></div></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-          <div class="mock-note">recreation · example data</div>
-        </div>
-      </article>
-
-      <!-- ========== CASE 2 · STOCK PREDICTION ========== -->
-      <article class="case">
-        <div class="case-copy">
-          <div class="case-kicker">
-            <span class="case-no">CS/02</span>
-            <div class="case-tags">
-              <span class="tag">Forecasting</span><span class="tag">Inventory</span><span class="tag">Cost savings</span>
-            </div>
-          </div>
-          <h3>Frame stock prediction: forecasting that pays for itself</h3>
-          <div class="case-block">
-            <h4>Problem</h4>
-            <p>Frames were bought on gut feel. Stockouts stalled framing mid-project; overstock tied up cash across three warehouses.</p>
-          </div>
-          <div class="case-block">
-            <h4>What I built</h4>
-            <p>Predicts three months of demand from last year's pattern, the current trend and a safety margin, minus what is already on the shelf and on order. Out comes a simple answer: <strong>exactly what to buy, per frame type, per branch</strong>. An independent second check recalculates everything so the numbers can be trusted.</p>
-          </div>
-          <div class="case-block">
-            <h4 class="impact-h">Impact</h4>
-            <p>$30k to $40k saved per year, and reordering moved from gut feel to a defensible number.</p>
-          </div>
-          <div class="case-metrics">
-            <span class="metric-chip"><b>$30k to $40k</b> saved / yr</span>
-            <span class="metric-chip"><b>10 to 25%</b> less dead stock</span>
-            <span class="metric-chip"><b>3 months</b> forecast ahead</span>
-          </div>
-        </div>
-        <div class="case-visual">
-          <div class="mock">
-            <div class="mock-bar">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="mock-title">frames-forecast / 3mo-rolling</span>
-            </div>
-            <div class="mock-body">
-              <div class="chart-frame" style="margin-bottom:12px;">
-                <div class="chart-legend">
-                  <span><i style="background:var(--ink-faint)"></i>Stock on hand</span>
-                  <span><i style="background:var(--amber)"></i>Forecast demand</span>
-                  <span><i style="background:var(--green)"></i>Recommended order</span>
-                </div>
-                <svg viewBox="0 0 420 130" width="100%" role="img" aria-label="Forecast bar chart">
-                  <g class="bars">
-                    <rect x="20"  y="62" width="18" height="58" fill="#3a3d45"/>
-                    <rect x="40"  y="38" width="18" height="82" fill="#f5a623" opacity="0.85"/>
-                    <rect x="60"  y="80" width="18" height="40" fill="#3ecf8e" opacity="0.9"/>
-                    <rect x="120" y="46" width="18" height="74" fill="#3a3d45"/>
-                    <rect x="140" y="58" width="18" height="62" fill="#f5a623" opacity="0.85"/>
-                    <rect x="160" y="104" width="18" height="16" fill="#3ecf8e" opacity="0.9"/>
-                    <rect x="220" y="76" width="18" height="44" fill="#3a3d45"/>
-                    <rect x="240" y="30" width="18" height="90" fill="#f5a623" opacity="0.85"/>
-                    <rect x="260" y="66" width="18" height="54" fill="#3ecf8e" opacity="0.9"/>
-                    <rect x="320" y="56" width="18" height="64" fill="#3a3d45"/>
-                    <rect x="340" y="50" width="18" height="70" fill="#f5a623" opacity="0.85"/>
-                    <rect x="360" y="96" width="18" height="24" fill="#3ecf8e" opacity="0.9"/>
-                  </g>
-                  <line x1="0" y1="120" x2="420" y2="120" stroke="#23262e"/>
-                  <text x="49"  y="129" font-size="8" fill="#5f5e58" text-anchor="middle">OAK-20 UK</text>
-                  <text x="149" y="129" font-size="8" fill="#5f5e58" text-anchor="middle">ALU-30 DE</text>
-                  <text x="249" y="129" font-size="8" fill="#5f5e58" text-anchor="middle">WAL-40 US</text>
-                  <text x="349" y="129" font-size="8" fill="#5f5e58" text-anchor="middle">BLK-20 UK</text>
-                </svg>
-              </div>
-              <table class="mock-table">
-                <thead>
-                  <tr><th>Frame / Branch</th><th class="num">Stock</th><th class="num">On order</th><th class="num">3-mo demand</th><th class="num">Order qty</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td>OAK-20 · UK</td><td class="num">312</td><td class="num">120</td><td class="num">448</td><td class="num" style="color:var(--green)">+180</td></tr>
-                  <tr><td>ALU-30 · DE</td><td class="num">505</td><td class="num">0</td><td class="num">391</td><td class="num" style="color:var(--ink-faint)">0</td></tr>
-                  <tr><td>WAL-40 · US</td><td class="num">128</td><td class="num">60</td><td class="num">402</td><td class="num" style="color:var(--green)">+260</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div class="mock-note">recreation · example data</div>
-        </div>
-      </article>
-
-      <!-- ========== CASE 3 · MAGNUM ========== -->
-      <article class="case">
-        <div class="case-copy">
-          <div class="case-kicker">
-            <span class="case-no">CS/03</span>
-            <div class="case-tags">
-              <span class="tag">Production planning</span><span class="tag">$200k project</span><span class="tag">Delivered on time</span>
-            </div>
-          </div>
-          <h3>Magnum Photos: production control for a $200k deadline</h3>
-          <div class="case-block">
-            <h4>Problem</h4>
-            <p>Roughly 5,000 bespoke-framed prints across nine production streams in three countries, staggered hard deadlines, and zero slack in the schedule.</p>
-          </div>
-          <div class="case-block">
-            <h4>What I built</h4>
-            <p>A production control system that told every team <strong>exactly how much to produce each day to hit the deadline</strong>, adjusting automatically as the numbers moved. Held-up artwork was set aside without stalling the rest. It rebuilt itself overnight from the latest order data, 156,000 live calculations doing the arithmetic.</p>
-          </div>
-          <div class="case-block">
-            <h4 class="impact-h">Impact</h4>
-            <p>Delivered in two months, on timeline. Slippage was visible the day it happened, not the week after.</p>
-          </div>
-          <div class="case-metrics">
-            <span class="metric-chip"><b>~5,000</b> framed prints</span>
-            <span class="metric-chip"><b>9</b> production streams</span>
-            <span class="metric-chip"><b>2 months</b>, on time</span>
-          </div>
-        </div>
-        <div class="case-visual">
-          <div class="mock">
-            <div class="mock-bar">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="mock-title">magnum-control / progress vs deadline / framing</span>
-            </div>
-            <div class="mock-body">
-              <div class="chart-frame">
-                <div class="chart-legend">
-                  <span><i style="background:var(--ink-faint)"></i>Planned</span>
-                  <span><i style="background:var(--amber)"></i>Actual</span>
-                  <span><i style="background:var(--red);height:10px;width:1px;"></i>Deadline</span>
-                </div>
-                <svg viewBox="0 0 420 150" width="100%" role="img" aria-label="Burn-down chart">
-                  <line x1="30" y1="10" x2="30" y2="130" stroke="#23262e"/>
-                  <line x1="30" y1="130" x2="410" y2="130" stroke="#23262e"/>
-                  <line x1="30" y1="70" x2="410" y2="70" stroke="#1a1d24" stroke-dasharray="3 4"/>
-                  <line x1="30" y1="40" x2="410" y2="40" stroke="#1a1d24" stroke-dasharray="3 4"/>
-                  <line x1="30" y1="100" x2="410" y2="100" stroke="#1a1d24" stroke-dasharray="3 4"/>
-                  <polyline points="30,16 370,126" fill="none" stroke="#5f5e58" stroke-width="1.6" stroke-dasharray="5 4"/>
-                  <polyline class="draw-line" points="30,16 80,26 130,42 180,50 230,72 280,84 330,104 370,124" fill="none" stroke="#f5a623" stroke-width="2.2"/>
-                  <circle class="fade-late" cx="370" cy="124" r="3.5" fill="#f5a623"/>
-                  <line class="fade-late" x1="370" y1="12" x2="370" y2="130" stroke="#f06a5d" stroke-width="1.4"/>
-                  <text class="fade-late" x="376" y="20" font-size="8.5" fill="#f06a5d">26 JUN</text>
-                  <text x="24" y="18" font-size="8" fill="#5f5e58" text-anchor="end">5.0k</text>
-                  <text x="24" y="72" font-size="8" fill="#5f5e58" text-anchor="end">2.5k</text>
-                  <text x="24" y="132" font-size="8" fill="#5f5e58" text-anchor="end">0</text>
-                  <text x="30" y="145" font-size="8" fill="#5f5e58">WK 1</text>
-                  <text x="200" y="145" font-size="8" fill="#5f5e58">WK 4</text>
-                  <text x="352" y="145" font-size="8" fill="#5f5e58">WK 8</text>
-                </svg>
-              </div>
-              <table class="mock-table" style="margin-top:12px;">
-                <thead><tr><th>Production line</th><th class="num">Remaining</th><th class="num">Daily target</th><th>Status</th></tr></thead>
-                <tbody>
-                  <tr><td>UK · standard frame</td><td class="num">184</td><td class="num">46 / day</td><td><span class="pill green">Ahead</span></td></tr>
-                  <tr><td>DE · premium frame</td><td class="num">97</td><td class="num">33 / day</td><td><span class="pill amber">Tight</span></td></tr>
-                  <tr><td>US · print only</td><td class="num">0</td><td class="num">Done</td><td><span class="pill green">Complete</span></td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div class="mock-note">recreation · example data</div>
-        </div>
-      </article>
-
-      <!-- ========== CASE 4 · ON-HOLD REDESIGN ========== -->
-      <article class="case">
-        <div class="case-copy">
-          <div class="case-kicker">
-            <span class="case-no">CS/04</span>
-            <div class="case-tags">
-              <span class="tag">UI / UX design</span><span class="tag">Prototype to production</span>
-            </div>
-          </div>
-          <h3>On-hold report: redesigning triage as a visual hierarchy</h3>
-          <div class="case-block">
-            <h4>Problem</h4>
-            <p>Hundreds of stuck orders in one flat list: no way to see who needed action today and who had been waiting silently for a week.</p>
-          </div>
-          <div class="case-block">
-            <h4>What I built</h4>
-            <p>I redesigned it from scratch: orders group under each client, <strong>colour-coded labels say exactly where things stand</strong>, and anything waiting too long gets flagged at the top. Built as a working prototype first, then shipped almost exactly as designed.</p>
-          </div>
-          <div class="case-block">
-            <h4 class="impact-h">Impact</h4>
-            <p>Triage follows the hierarchy now, and the pattern became the interaction template for the rest of the platform.</p>
-          </div>
-          <div class="case-metrics">
-            <span class="metric-chip"><b>4</b> colour-coded states</span>
-            <span class="metric-chip"><b>Prototype</b> → production</span>
-          </div>
-        </div>
-        <div class="case-visual">
-          <div class="mock">
-            <div class="mock-bar">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="mock-title">on-hold report / tree view</span>
-            </div>
-            <div class="mock-body">
-              <div class="escalation">⚠ 2 reasons stale: no open action for 5+ days</div>
-              <div class="tree-client">
-                <div class="tree-client-head">
-                  <span class="name">Atelier North</span>
-                  <span class="branch-chip">UK</span><span class="branch-chip">DE</span>
-                  <span style="margin-left:auto"><span class="pill red">Needs action</span></span>
-                </div>
-                <div class="tree-reason">
-                  <span class="r-label">└ Awaiting replacement artwork</span>
-                  <span class="pill red">Action</span>
-                  <span class="r-meta">6 orders · £2,140</span>
-                </div>
-                <div class="tree-reason">
-                  <span class="r-label">└ Frame moulding out of stock</span>
-                  <span class="pill amber">Awaiting reply</span>
-                  <span class="r-meta">2 orders · £480</span>
-                </div>
-              </div>
-              <div class="tree-client">
-                <div class="tree-client-head">
-                  <span class="name">Studio Vireo</span>
-                  <span class="branch-chip">US</span>
-                  <span style="margin-left:auto"><span class="pill violet">Unresponsive</span></span>
-                </div>
-                <div class="tree-reason">
-                  <span class="r-label">└ Address confirmation needed</span>
-                  <span class="pill violet">3 chases</span>
-                  <span class="r-meta">4 orders · $1,315</span>
-                </div>
-              </div>
-              <div class="tree-client">
-                <div class="tree-client-head">
-                  <span class="name">Gallery Meridian</span>
-                  <span class="branch-chip">DE</span>
-                  <span style="margin-left:auto"><span class="pill green">Resolved</span></span>
-                </div>
-                <div class="tree-reason">
-                  <span class="r-label">└ Payment cleared, released to print</span>
-                  <span class="pill green">Done</span>
-                  <span class="r-meta">9 orders · €3,720</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="mock-note">recreation · example data</div>
-        </div>
-      </article>
-
-      <!-- ========== CASE 5 · AUTOMATION TOOLKIT ========== -->
-      <article class="case">
-        <div class="case-copy">
-          <div class="case-kicker">
-            <span class="case-no">CS/05</span>
-            <div class="case-tags">
-              <span class="tag">AI agents</span><span class="tag">Run on schedules</span><span class="tag">Act unattended</span>
-            </div>
-          </div>
-          <h3>The agent fleet: chores that run themselves on a schedule</h3>
-          <div class="case-block">
-            <h4>Problem</h4>
-            <p>Beneath the big systems sits a layer of pure chasing: approving routine purchase orders, collecting action items, watching carrier claim deadlines, reminding branch leads to count stock. None of it is hard. All of it needs a human to remember, several times a day.</p>
-          </div>
-          <div class="case-block">
-            <h4>What I built</h4>
-            <p>It started as one-shot tools, like AI-written meeting actions posted to Slack. Now it is a fleet of <strong>AI agents that run on schedules and act on their own</strong>. One reviews and approves routine purchase orders three times a day across all three branches, flagging anything unusual. Another sweeps Slack for action items, then <strong>checks the live systems to verify what is actually done</strong>. Others watch carrier claim deadlines daily and chase weekly stock counts. Only the exceptions reach a human.</p>
-          </div>
-          <div class="case-block">
-            <h4 class="impact-h">Impact</h4>
-            <p>The chasing layer runs without me. Approvals clear in hours instead of days, claim deadlines stopped slipping, and the to-do list writes and audits itself.</p>
-          </div>
-          <div class="case-metrics">
-            <span class="metric-chip"><b>4</b> agents on schedules</span>
-            <span class="metric-chip"><b>~7</b> runs per day</span>
-            <span class="metric-chip"><b>Exceptions</b> only, to a human</span>
-          </div>
-        </div>
-        <div class="case-visual">
-          <div class="mock">
-            <div class="mock-bar">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="mock-title">agent-fleet / schedules / today</span>
-            </div>
-            <div class="mock-body">
-              <table class="mock-table" style="margin-bottom:12px;">
-                <thead>
-                  <tr><th>Agent</th><th>Schedule</th><th>Last run</th><th>Status</th></tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>po-approver</td><td>3x daily</td><td>14 approved, 1 flagged</td>
-                    <td><span class="pill amber">1 flag</span></td>
-                  </tr>
-                  <tr>
-                    <td>action-sweep</td><td>3x weekdays</td><td>6 found, 4 verified done</td>
-                    <td><span class="pill green">Clear</span></td>
-                  </tr>
-                  <tr>
-                    <td>claims-watch</td><td>daily</td><td>2 claims nearing deadline</td>
-                    <td><span class="pill red">Action</span></td>
-                  </tr>
-                  <tr>
-                    <td>stock-nudge</td><td>weekly</td><td>5 branch leads chased</td>
-                    <td><span class="pill green">Sent</span></td>
-                  </tr>
-                </tbody>
-              </table>
-              <div class="slack-msg" style="border-left-color:var(--amber);">
-                <div class="s-head">#ops-alerts · today 09:04</div>
-                <div class="s-body">⚠ PO held for review: frame mouldings at 3x the usual quantity for this branch → left for a human. The other 14 were approved.</div>
-              </div>
-              <div class="slack-msg" style="margin-top:8px;">
-                <div class="s-head">#ops-team · today 09:31</div>
-                <div class="s-body">✅ Action sweep: 4 of 6 open items verified complete against live systems. 2 still open: courier cutoff confirmation (Ops), moulding PO chase (Purchasing).</div>
-              </div>
-            </div>
-          </div>
-          <div class="mock-note">recreation · example data</div>
-        </div>
-      </article>
-
+    <div role="tabpanel" id="bo-2" aria-labelledby="bo-t2" hidden>
+      <p class="say">What each site has, what is on the way, and what to order next.</p>
+      <div class="shell"><div class="win bo"><aside><b class="logo"><u></u><span>Big</span>Ops</b><i>Alerts<em class="bl">6</em></i><i>Purchase Order</i><i>Shipment Tracker</i><i>Stock</i><i class="sub on">Current Stock</i><i class="sub">Stock Checks</i><i class="sub">Storage Runs</i><i class="sub">Stock Discrepancies</i><i class="sub">Defect Log</i><i class="sub">Stock Value</i></aside>
+        <div class="main"><div class="hr"><h4>Stock List</h4><span class="bt">All Products</span></div><div class="kp" id="kp"></div>
+          <div class="box"><div class="hr"><h5>Inventory Items (6)</h5><span class="bt">Export CSV</span></div><div class="sx"><table class="ce"><thead><tr><th>SKU Name</th><th>Region</th><th>Net<br>Available</th><th>Upcom.<br>Deliv.</th><th>MOQ</th><th>Projected<br>Stock</th><th>Status</th><th>Suggested<br>Order</th></tr></thead><tbody id="inv"></tbody></table></div></div></div></div></div>
     </div>
-  </section>
-
-  <!-- ================= APPROACH ================= -->
-  <section class="section" id="approach">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="index">02</span>
-        <h2>How I work</h2>
-      </div>
-      <div class="approach-grid">
-        <div class="approach-card">
-          <div class="a-no">A/01</div>
-          <h3>Operator first, builder second</h3>
-          <p>Every tool here exists because I felt the problem personally: I run these operations daily. The software isn't speculative product work; it's the shortest path from a recurring pain to a permanent fix.</p>
-        </div>
-        <div class="approach-card">
-          <div class="a-no">A/02</div>
-          <h3>AI as a force multiplier</h3>
-          <p>Hundreds of hours deep into Claude Code, Anthropic's AI coding tool. It's how I design, build, test and ship real software as one person, and the reason a two-person ops team can do the work of five.</p>
-        </div>
-        <div class="approach-card">
-          <div class="a-no">A/03</div>
-          <h3>Numbers or it didn't happen</h3>
-          <p>Every system earns its keep in measurable terms: hours saved, dollars recovered, stockouts avoided, deadlines hit. If the impact can't be counted, the tool gets rethought or retired.</p>
-        </div>
-      </div>
+    <div role="tabpanel" id="bo-3" aria-labelledby="bo-t3" hidden>
+      <p class="say">Every hand-signed sale, and exactly where each one stands between printing, signing and dispatch.</p>
+      <div class="shell"><div class="win bo"><aside><b class="logo"><u></u><span>Big</span>Ops</b><i class="on">Hand Signed Tracker</i><i>On-Hold Management</i><i>Orders Pipeline</i><i>Shipments</i><i>Help Center</i><i>Settings</i></aside>
+        <div class="main"><h4>Hand-Signed Tracker</h4><p class="mut">Production branch, signing location, and exactly where each drop stands</p><p class="sec">LIVE<em>2</em></p><div id="hs"></div></div></div></div>
     </div>
-  </section>
-
-  <!-- ================= CONTACT ================= -->
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <h2>Operations that run themselves don't happen by themselves. <em>Let's talk.</em></h2>
-      <p class="contact-sub">
-        I'm based in Bangalore, working remotely across European and US time zones.
-        The fastest way to reach me is email.
-      </p>
-      <div class="contact-actions">
-        <button class="btn primary copy-email" type="button" data-email="tahashaikh15@gmail.com" aria-live="polite">tahashaikh15@gmail.com</button>
-        <a class="btn ghost" href="https://www.linkedin.com/in/taha-s-16212a88/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="btn ghost" href="https://github.com/harbuger" target="_blank" rel="noopener">GitHub ↗</a>
-      </div>
+    <div role="tabpanel" id="bo-4" aria-labelledby="bo-t4" hidden>
+      <p class="say">Staff capacity against orders for the days ahead, so gaps are filled before they happen.</p>
+      <div class="shell"><div class="win bo gr"><aside><b class="logo"><u></u><span>Big</span>Ops</b><i>Alerts</i><i>Announcements</i><i class="on">Roster Tracker</i><i>Freelancer Database</i><i>Permanent Staff</i><i>Weekly Hours</i><i>Billing &amp; Timesheets</i><i>Invoicing</i><i>Trial Pipeline</i></aside>
+        <div class="main"><h4>Roster Tracker</h4>
+          <div class="box"><div class="hr"><h5>Capacity overview</h5><span class="seg g"><u class="on">Booked</u><u>Offered</u></span><span class="seg g"><u class="on">Graph</u><u>Numbers</u></span></div><div class="sx"><svg id="cap" viewBox="0 0 760 230" role="img" aria-label="Staff capacity and orders due over ten days, with a shortfall in the middle of the period"></svg></div><p class="lg"><span style="--c:#4A6838">Staff capacity</span><span style="--c:#D4A020">Orders (due)</span><span style="--c:#dcefe9">Covered</span><span style="--c:#f9dcdc">Short</span></p></div>
+          <div class="hr end2"><span class="bt gl">+ Add Extra Cover</span><span class="bt gs">Book staff</span></div>
+          <div class="box"><div class="hr"><h5>Staff planning</h5><span class="seg g"><u class="on">Numbers</u><u>Names</u></span></div><div class="sx"><div class="days" id="days"></div></div><p class="lg"><span style="--c:#3D5028">Permanent</span><span style="--c:#7A9A5E">Freelancers</span><span style="--c:#2D8B8B">Trial</span><span style="--c:#D4A020">Offered</span><span style="--c:#FCE4EC">Absent</span></p></div></div></div></div>
     </div>
-  </section>
-
+    <p class="cap">Screens recreated from the live product with example data.</p>
+  </article>
+  <article class="piece" id="magnum">
+    <div class="ph"><h3>A $200k Magnum Photos sale, replanned every day</h3>
+      <div><p>I was Magnum’s main point of contact, agreeing timelines, samples and order changes with their team while managing production on ours, across three countries and three deadlines.</p>
+      <p>My planning system recalculated every site’s target each day from what was left and the days remaining, so any slip showed up the same day, while there was still time to fix it. Drag through the days to see it work.</p></div></div>
+    <div class="shell"><div class="win mg" id="mtrk"><div class="mh"><div><b>Print Sale <span>Tracker</span></b><small>Production from 11 May</small></div></div>
+      <div class="mctl"><button type="button" class="pl go" id="mplay" aria-label="Play"></button><output id="mdate" for="mday"></output><input type="range" id="mday" min="0" max="24" value="14" aria-label="Day of the sale"></div>
+      <p class="mtot"><b id="mdone"></b><span>of <span id="mall"></span> orders shipped</span></p><div class="mtb"><u id="mbar"></u></div>
+      <div class="mc" id="mc"></div><p class="cap2">Blue line: orders left. Grey line: the plan.</p></div></div>
+    <dl class="figs"><div><dt>4,800+</dt><dd>orders and 8,800+ prints, 1,800 of them framed</dd></div><div><dt>90%</dt><dd>of orders shipped within 7 weeks</dd></div><div><dt>Next sale</dt><dd>planned straight after, with 2,250 orders</dd></div></dl>
+    <p class="cap">Tracker shown with example data.</p>
+  </article>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p>© 2026 Taha Shaikh. All product visuals on this page are recreations built with example data. No customer, supplier, financial or internal records appear on this site.</p>
-    <p>Designed and built by me, with Claude Code.</p>
-  </div>
-</footer>
+<section class="dark pad"><div class="in"><h2 style="margin-bottom:34px">When it has to happen fast</h2><div class="trio">
+  <div><div class="n">One week</div><h3>To set up the supply chain for a new Dallas studio</h3><p>I sourced $60k of equipment, ink and packaging from 11 suppliers. The studio was shipping 850+ orders a week within six weeks of its first order.</p></div>
+  <div><div class="n">Six weeks</div><h3>To ship nearly 28,000 orders at Christmas 2026</h3><p>I set the order deadlines, rolled out a bonus to keep freelancers on board through the season, and worked with site managers daily to resolve delays.</p></div>
+  <div><div class="n">16 days</div><h3>To clear 96% of a 700-order backlog</h3><p>After the 2025 Christmas peak, I took the backlog from about 700 orders down to 25.</p></div>
+</div></div></section>
 
-<script src="script.js"></script>
+<section class="in pad" id="career">
+  <h2>Career</h2>
+  <div class="job"><div><h3>The Printspace</h3><span>August 2025 to present, remote</span></div><ul><li>Head of Operations since November 2025, promoted from Operations Manager within 3 months</li><li>Built its operations systems and processes from the ground up</li></ul></div>
+  <div class="job"><div><h3>Fresh Prints</h3><span>January 2021 to June 2025, Hyderabad</span></div><ul><li>Operations Associate to Operations Team Lead, promoted at every review for 4 years</li><li>Managed $2M+ in client orders and trained 25+ associates and managers</li><li>Improved profitability by $240k by analysing job costs</li></ul></div>
+  <div class="job"><div><h3>Osmania University</h3><span>Hyderabad</span></div><ul><li>Bachelor’s in Computer Science</li></ul></div>
+</section>
+
+<section class="end pad" id="contact"><div class="in">
+  <h2>Get in touch</h2>
+  <p>I’m based in Bangalore and work with teams across Europe and the US every day.</p>
+  <div class="acts"><button class="btn main" id="mail" type="button">tahashaikh15@gmail.com</button><button class="btn main" id="tel" type="button">+91 83740 88197</button><a class="btn" href="resume.pdf">Resume</a><a class="btn" href="https://www.linkedin.com/in/taha-s-16212a88/">LinkedIn</a><a class="btn" href="https://github.com/harbuger">GitHub</a></div>
+  <p id="said" role="status">Select the email address or phone number to copy it.</p>
+</div></section>
+<footer class="in">© 2026 Taha Shaikh. Figures are rounded.</footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+const clock=()=>document.querySelectorAll('[data-tz]').forEach(e=>e.textContent=new Intl.DateTimeFormat('en-US',{timeZone:e.dataset.tz,hour:'numeric',minute:'2-digit'}).format(new Date()));
+clock();setInterval(clock,15000);
+/* tabs */
+document.querySelectorAll('[data-tabs]').forEach(l=>{const t=[...l.children];const go=(b,f)=>{t.forEach(x=>{const on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on});if(f)b.focus()};go(t[0]);
+l.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b)});l.addEventListener('keydown',e=>{const i=t.indexOf(document.activeElement),d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d&&i>-1){e.preventDefault();go(t[(i+d+t.length)%t.length],1)}})});
+/* BigOps, example data */
+const ST={STOCKOUT:'#c34b5f;color:#fff',CRITICAL:'#c34b5f;color:#fff',WARNING:'#89c4d9;color:#0f3542',REORDER:'#dbeafe;color:#1d4ed8',HEALTHY:'#eef1f4;color:#55616f'};
+const RG={UK:'#E1F5EE;color:#085041',US:'#E6F1FB;color:#0C447C',DE:'#FAEEDA;color:#633806',TX:'#EDE7F6;color:#4527A0'},rg=r=>r.map(x=>`<span class="rg" style="background:${RG[x]}">${x}</span>`).join('');
+$('ci').innerHTML=[['AN','Atelier North','Return received · Client request · Address not valid',['UK','DE'],9,4,5,[['Return received',2,2],['Client request',1,2],['Address not valid',1,1]]],['SV','Studio Vireo','Address not valid',['US','TX'],8,5,3],['GM','Gallery Meridian','Buyer request / info req',['DE'],4,1,3]].map(([i,n,r,g,t,o,c,x])=>`<div class="ci${x?' op':''}"><div><p><span class="av">${i}</span><b>${n}</b><span class="bt">+ Add task</span></p><small>${r}</small><br>${rg(g)}<small>${t} new</small></div><div><b>${t}</b><small>ORDERS</small><span class="sb"><u style="width:${o/t*100}%"></u></span><span class="po">${o} open</span>${c?`<span class="pc2">${c} in comms</span>`:''}</div></div>${x?x.map(([q,o,c])=>`<div class="rs"><b>${q}</b><span class="po">${o} open</span><span class="pc2">${c} in comms</span><small>${o+c} orders</small></div>`).join(''):''}`).join('');
+$('kp').innerHTML=[['STOCKOUT',1,'#c34b5f'],['CRITICAL',1,'#c34b5f'],['WARNING',1,'#3f8fac'],['REORDER',1,'#2563c9'],['HEALTHY',2,'#3f8fac']].map(([a,b,c])=>`<div><u style="--c:${c}"></u><span><b style="color:${c}">${b}</b><small>${a}</small></span></div>`).join('');
+$('inv').innerHTML=[['A3 Oak Frame','UK',0,40,25,-20,'STOCKOUT',60],['30x40 Black Frame','US',18,0,60,-22,'CRITICAL',120],['A2 White Frame','DE',35,20,15,14,'WARNING',45],['50x50 Black Frame','TX',52,0,30,21,'REORDER',30],['A4 Oak Frame','DE',96,50,25,88,'HEALTHY','–'],['40x50 White Frame','US',140,0,40,97,'HEALTHY','–']].map(r=>`<tr>${r.map((v,i)=>`<td>${i==6?`<span class="sp" style="background:${ST[v]}">${v}</span>`:i==1?`<span class="rp">${v}</span>`:i==4?`<span class="mq">${v}</span>`:i?v:`<b>${v}</b>`}</td>`).join('')}</tr>`).join('');
+const RL=['Pre-checks','SKU+Ref','Production','Signing','Distribution','Fulfil'];
+$('hs').innerHTML=[['Winter Studies','Atelier North','01 Dec to 14 Dec',3,['UK','In-house (branch)','UK','18 Dec'],214,260,260],['Paper Birds','Studio Vireo','28 Nov to 02 Dec',2,['DE','At artist','DE','22 Dec'],148,170,95]].map(([n,c,w,s,k,o,r,d])=>`<div class="hc"><div><h5>${n}<em>HS</em></h5><small>${c}</small><small class="mono2">Sale · ${w}</small><dl>${['Production','Signing','Distribution','Arrives'].map((x,i)=>`<dt>${x}</dt><dd>${k[i]}</dd>`).join('')}</dl></div><div><small>Currently · <b class="gn">${RL[s]}</b></small><div class="rl">${RL.map((x,i)=>`<span class="${i<s?'d':i==s?'n':''}">${x}</span>`).join('')}</div><p class="stg"><small>Stages <b>${s} / 6</b></small><span><u style="width:${s/6*100}%"></u></span><small>${Math.round(s/6*100)}%</small></p></div><div class="nums"><p><small>ORDERS</small><b>${o}</b></p><p><small>PRINTS</small><b class="gn">${r}</b></p><p><small>PRINTED</small><b>${d} / ${r}</b></p></div></div>`).join('');
+{const c=[230,245,238,225,180,172,240,262,255,268],o=[150,168,182,210,262,250,205,170,182,160],X=i=>44+i*78,Y=v=>200-v*.62,at=(a,t)=>{const i=Math.min(8,Math.floor(t)),f=t-i,g=f*f*(3-2*f);return a[i]+(a[i+1]-a[i])*g};let g='';for(const v of [0,100,200,300])g+=`<line x1="44" x2="746" y1="${Y(v)}" y2="${Y(v)}" stroke="#e8ede2"/><text x="34" y="${Y(v)+4}" font-size="13" text-anchor="end" fill="#6b7a60">${v}</text>`;const N=108,p=[...Array(N+1)].map((_,i)=>i*9/N);
+for(let i=0;i<N;i++){const u=p[i],w=p[i+1],m=(u+w)/2;g+=`<polygon fill="${at(c,m)>=at(o,m)?'#e2f2ed':'#fae1e1'}" points="${X(u)},${Y(at(c,u))} ${X(w)+.5},${Y(at(c,w))} ${X(w)+.5},${Y(at(o,w))} ${X(u)},${Y(at(o,u))}"/>`}
+const L=(a,k)=>`<polyline fill="none" stroke="${k}" stroke-width="2.4" points="${p.map(t=>X(t)+','+Y(at(a,t))).join(' ')}"/>`;$('cap').innerHTML=g+L(c,'#4A6838')+L(o,'#D4A020')+[...Array(10)].map((_,i)=>`<text x="${X(i)}" y="222" font-size="13" text-anchor="${i==9?'end':'middle'}" fill="#6b7a60">${11+i}/01</text>`).join('')}
+$('days').innerHTML=[['Mon',11,6,3,0,0,0],['Tue',12,6,3,1,0,0],['Wed',13,6,3,0,0,0],['Thu',14,6,4,0,0,0],['Fri',15,5,3,0,2,1],['Mon',18,5,3,0,3,1],['Tue',19,6,5,1,0,0],['Wed',20,6,5,0,0,0]].map(([d,n,...v])=>`<div${n==11?' class="td"':''}><small>${d}</small><b>${n}</b><span>${v.map((q,i)=>q?`<i style="background:${['#3D5028','#7A9A5E;color:#14210a','#2D8B8B','#D4A020;color:#2b1f00','#FCE4EC;color:#b3261e'][i]}">${q}</i>`:'').join('')}</span></div>`).join('');
+/* Animated stories. One small player runs them all: each step lasts a few seconds and has timed beats.
+   In the markup, data-on lists the steps a layer belongs to, and data-b="2" (or "3:2") shows a part at beat 2 (of step 3). */
+{const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;window.__at={};
+const story=(id,S)=>{const F=$(id),L=F.querySelector('.stp'),G=[...F.querySelectorAll('[data-on]')].map(e=>({e,on:e.dataset.on.split(' ').map(Number),b:[...e.querySelectorAll('[data-b]')].map(x=>{const p=x.dataset.b.split(':');return{x,s:p[1]?+p[0]:null,n:+(p[1]||p[0])}})}));
+L.innerHTML=S.map(s=>`<li><button type="button">${s[0]}<span><i>${s[1]}</i></span></button></li>`).join('');
+F.insertAdjacentHTML('beforeend',`<div class="fctl"><button type="button" class="pl"></button><span></span><button type="button" class="nx pv" aria-label="Previous step"></button><button type="button" class="nx" aria-label="Next step"></button></div>`);
+const B=[...L.querySelectorAll('button')],P=F.querySelector('.pl'),N=F.querySelector('.fctl span'),[bk,fw]=F.querySelectorAll('.nx');let sc=0,t=0,on=false,want=!calm,last=0;
+const paint=()=>{const T=S[sc][3];for(let i=1;i<6;i++)F.classList.toggle('b'+i,t>=(T[i-1]??1e9));F.classList.toggle('b0',t<.12);
+for(const g of G){const v=g.on.includes(sc);g.e.classList.toggle('in',v);if(v)for(const b of g.b){const s=b.s??g.on[0];b.x.classList.toggle('hit',sc>s||(sc==s&&t>=(T[b.n-1]??1e9)))}}};
+const enter=i=>{sc=i;t=0;F.dataset.s=i;B.forEach((b,k)=>{b.setAttribute('aria-current',k==i);b.style.setProperty('--p',k<i?1:0)});N.textContent=`Step ${i+1} of ${S.length}`;paint()};
+const end=()=>{t=S[sc][2]-.01;paint();B[sc].style.setProperty('--p',1)};
+const tick=n=>{if(!on)return;t+=Math.min(1,Math.max(0,(n-last)/1000));last=n;paint();B[sc].style.setProperty('--p',Math.min(1,t/S[sc][2]));if(t>=S[sc][2])enter((sc+1)%S.length);requestAnimationFrame(tick)};
+const play=v=>{if(v&&!on){on=true;last=performance.now();requestAnimationFrame(tick)}else if(!v)on=false;P.classList.toggle('go',!on);P.setAttribute('aria-label',on?'Pause animation':'Play animation')};
+const pick=i=>{enter((i+S.length)%S.length);if(!on)end()};
+P.onclick=()=>{want=!on;play(want)};B.forEach((b,i)=>b.onclick=()=>pick(i));bk.onclick=()=>pick(sc-1);fw.onclick=()=>pick(sc+1);
+enter(0);if(calm)end();play(false);
+const seen=new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&want)play(true);else if(!v)play(false)},{threshold:.4});seen.observe(F.querySelector('.sc'));
+window.__at[id]=(i,s)=>{want=false;play(false);enter(i);t=s;paint();F.classList.add('still')}};
+
+$('trays').innerHTML=[...Array(15)].map((_,i)=>`<u class="${i==6?'t':[0,3,5,8,11,13].includes(i)?'f':''}">S-${11+i}</u>`).join('');
+$('dem').innerHTML=[62,70,66,81,88,96].map(v=>`<i style="--h:${v}"></i>`).join('')+[[108,1],[121,1],[134,1]].map(([v,b])=>`<i class="fc" data-b="${b}" style="--h:${v}"><s data-b="2"></s></i>`).join('');
+
+story('ag',[
+['Listen','Three times a day, it reads Slack and stand-up notes to find what needs me.',3.8,[1.1,2]],
+['Check','It looks in the live systems, and closes anything that’s already done.',4,[.7,1.5,2.3]],
+['Plan','Whatever is left becomes a ticket, with the plan already written.',3.7,[.6,1.2,1.8]],
+['Reply','It drafts the reply. I read it, then press send.',3.8,[.4,1.8,2.4]],
+['Approve','A second agent compares each purchase order with past ones, and approves the routine ones.',4,[.5,1,1.5,2]],
+['Stop','Anything odd is stopped before money is spent, with the reason.',4.6,[.4,1.5,2.3]]]);
+story('au',[
+['Set up','The artist chooses to send the work to our studio, and sets a send-by date.',3.3,[.9,1.7]],
+['Label','Each artwork is wrapped and gets its own barcode before it travels.',3.3,[.5,1.4]],
+['Check in','The team scans it, checks it against the listing and photographs both sides.',4.4,[1.4,2,2.6,3]],
+['Store','It’s held in a numbered tray while the bidding runs.',2.9,[.9]],
+['Sell and pick','When the winning bid is paid, the team is told exactly which tray to go to.',5,[.7,1.3,2,2.9]],
+['Ship','After a second check it’s “In Hand”, and ships on the same path as every print.',5.4,[1.3,2.1,2.9,3.6]]]);
+story('su',[
+['Forecast','Demand for each frame is predicted from past sales, the current trend and a safety margin.',4,[.6,1.7]],
+['Spot','Anything about to run out is flagged, with how many to order.',3.8,[.8,1.7]],
+['Order','The purchase order is checked against past ones before it’s approved.',3.9,[.6,1.1,1.6,2.3]],
+['Ship','US frames used to be flown over. Now they go by sea, for 75% less per frame.',4.8,[.4,1.4,2.3]],
+['Restock','When the shipment lands, stock goes up at the right site.',4.2,[1,1.9]]]);
+
+/* print sale tracker: drag through the days. Example data, one entry per working day from 11 May */
+const Q=[{n:'Prints',t:3200,dl:24,d:'12 Jun',s:[0,0,40,95,130,150,155,160,160,155,150,150,145,150,150,150,150,150,150,150,150,150,160,150]},{n:'Black & white frames',t:900,dl:34,d:'26 Jun',s:[0,0,0,8,14,18,22,24,26,28,30,30,32,34,34,34,34,34,34,34,34,34,34,34,32]},{n:'Walnut frames',t:210,dl:29,d:'19 Jun',s:[0,0,0,0,0,0,0,0,2,4,5,6,8,9,10,11,12,12,12,13,13,13,12,12,12]}];
+Q[0].s.push(3200-Q[0].s.reduce((a,b)=>a+b,0));
+const D0=new Date(2026,4,11),day=i=>{const d=new Date(D0);d.setDate(d.getDate()+Math.floor(i/5)*7+i%5);return d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})},left=(q,i)=>q.t-q.s.slice(0,i+1).reduce((a,b)=>a+b,0),all=Q.reduce((a,q)=>a+q.t,0),nf=v=>v.toLocaleString('en-GB');
+$('mc').innerHTML=Q.map(q=>`<div><div class="mt1"><span>${q.n}</span><span class="pc"></span></div><strong></strong><small>left of ${nf(q.t)} orders</small><dl><div><dt></dt><dd>Needed</dd></div><div><dt></dt><dd>Last 5 working days</dd></div></dl><svg viewBox="0 0 320 132" role="img" aria-label="${q.n}: orders left, against plan"><g stroke="#d5d8de"><path d="M8 10H312M8 60H312M8 110H312"/></g><path d="M8 10L312 110" stroke="#70757f" stroke-width="2"/><polyline fill="none" stroke="#2A72D4" stroke-width="3"/><circle r="5" fill="#2A72D4"/><text x="8" y="128">11 May</text><text x="312" y="128" text-anchor="end">Due ${q.d}</text></svg></div>`).join('');
+const cards=[...$('mc').children],R=$('mday');
+const show=i=>{i=Math.max(0,Math.min(24,+i||0));R.value=i;R.style.setProperty('--v',i/24);$('mdate').textContent=day(i);R.setAttribute('aria-valuetext',day(i));let L=0;Q.forEach((q,k)=>{const c=cards[k],l=left(q,i),w=q.dl-i,need=l?Math.ceil(l/Math.max(1,w)):0,a5=q.s.slice(Math.max(0,i-4),i+1),avg=Math.round(a5.reduce((a,b)=>a+b,0)/a5.length),ok=!l||avg>=need;L+=l;
+c.querySelector('strong').textContent=nf(l);const p=c.querySelector('.pc');p.textContent=!l?'DONE':i<2?'STARTING':ok?'ON PACE':'BEHIND';p.className='pc '+(!l||ok?'ok1':i<2?'':'no');const [x,y]=c.querySelectorAll('dt');x.textContent=l?need+' a day':'0';y.textContent=avg+' a day';
+const X=j=>8+(j+1)/(q.dl+1)*304,Y=v=>10+(1-v/q.t)*100;c.querySelector('polyline').setAttribute('points','8,10 '+q.s.slice(0,i+1).map((_,j)=>X(j).toFixed(1)+','+Y(left(q,j)).toFixed(1)).join(' '));const o=c.querySelector('circle');o.setAttribute('cx',X(i));o.setAttribute('cy',Y(l))});
+$('mdone').textContent=nf(all-L);$('mall').textContent=nf(all);$('mbar').style.width=(all-L)/all*100+'%'};
+let run=0,mt=0,began=false;const go=()=>{cancelAnimationFrame(run);mt=performance.now();$('mplay').classList.remove('go');$('mplay').setAttribute('aria-label','Pause');const from=+R.value>=24?0:+R.value;const f=n=>{const i=Math.min(24,from+Math.max(0,Math.floor((n-mt)/330)));if(i!=+R.value)show(i);if(i<24)run=requestAnimationFrame(f);else halt()};show(from);run=requestAnimationFrame(f)},halt=()=>{cancelAnimationFrame(run);run=0;$('mplay').classList.add('go');$('mplay').setAttribute('aria-label','Play')};
+R.oninput=()=>{halt();began=true;show(R.value)};$('mplay').onclick=()=>run?halt():go();show(calm?24:14);halt();
+const mag=new IntersectionObserver(e=>{if(e[0].isIntersecting&&!began&&!calm){began=true;show(0);go()}},{threshold:.45});mag.observe($('mtrk'));window.__at.mtrk=i=>{began=true;halt();show(i)}}
+for(const [i,v,n] of [['mail','tahashaikh15@gmail.com','Email address'],['tel','+918374088197','Phone number']])$(i).onclick=async()=>{try{await navigator.clipboard.writeText(v);$('said').textContent=n+' copied.'}catch{$('said').textContent='Copy it from here: '+$(i).textContent}};
+}</script>
 </body>
 </html>
